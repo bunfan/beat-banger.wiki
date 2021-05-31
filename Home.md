@@ -3,6 +3,7 @@
 More stuff will be added here momentarily <3
 
 ### Pages
+[FAQ](https://github.com/bunfan/beat-banger-public/wiki/FAQ)<br />
 [ChangeLog](https://github.com/bunfan/beat-banger-public/wiki/ChangeLog)<br />
 [How To Mod](https://github.com/bunfan/beat-banger-public/wiki/How-To-Mod)
 
