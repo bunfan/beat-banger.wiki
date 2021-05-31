@@ -1,0 +1,26 @@
+### Frequently Asked Questions
+
+<br />
+
+Q : What was the main inspiration behind the idea of Beat Banger?<br />
+> I thought the idea was fun
+
+<br />
+
+Q : What engine does the game run on?<br />
+> The [Godot](https://godotengine.org/) Engine
+
+<br />
+
+Q : How do I make a mod for Beat Banger?<br />
+> Read the [How To Mod](https://github.com/bunfan/beat-banger-public/wiki/How-To-Mod) page.
+
+<br />
+
+Q : Are there any plans for a mobile version?<br />
+> Maybe in the future
+
+<br />
+
+Q : Any chances for port on consoles?<br />
+> It's not planned.
