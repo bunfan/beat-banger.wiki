@@ -3,4 +3,10 @@
 More stuff will be added here momentarily <3
 
 ### Pages
-[ChangeLog](https://github.com/bunfan/beat-banger-public/wiki/ChangeLog)
+[ChangeLog](https://github.com/bunfan/beat-banger-public/wiki/ChangeLog)<br />
+[How To Mod](https://github.com/bunfan/beat-banger-public/wiki/How-To-Mod)
+
+### Links
+[Download The Game](https://bunfan-games.itch.io/beat-banger)<br />
+[Community Discord](https://discord.gg/HHFAFUCv8e)<br />
+[Support the Patreon](https://www.patreon.com/komdog)
