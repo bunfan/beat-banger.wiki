@@ -1,3 +1,14 @@
+# v1.1
+
+**Tweaks**
+- Tweaked round end screen note values to match the in game ones
+- Tweaked the animation time for the logo on the main menu
+
+**Fixes**
+
+- Fixed a bug that caused the pause menu to act strangely
+- Fixed a bug that crashes mod menu if no mods loaded
+
 # v1.0
 
 These are changes documented since the DEMO version of the game
