@@ -24,3 +24,6 @@ Q : Are there any plans for a mobile version?<br />
 
 Q : Any chances for port on consoles?<br />
 > It's not planned.
+
+Q : Where can I find the demo version of the game?
+> Here : https://bunfan-games.itch.io/beat-banger-demo The password is demogang
