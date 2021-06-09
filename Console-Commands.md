@@ -7,6 +7,7 @@ You can open the console on the main menu of the game by pressing <kbd>/</kbd>. 
 * `freecandy` : Unlocks all levels<br />
 * `resetdata` : Locks all levels<br />
 * `handsfree` : Toggles "Autoplay" Mode<br />
+* `demogang` : Secret level for playing the demo!
 
 **Debugging:**<br />
 * `debug` : Toggles "Debug" mode<br />
