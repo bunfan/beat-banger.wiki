@@ -1,3 +1,11 @@
+# v1.2
+
+New Features
+- Backwards compatibility with v0.031 charts
+- Firebase DB integration
+- Online chart downloading framework
+- Secret level (Check the wiki) :eyes:
+
 # v1.1
 
 **Tweaks**
