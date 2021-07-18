@@ -19,7 +19,30 @@ bpm : The beats per minute of the previously selected song used to control note 
 note_offset : A manual offset to allow for making notes appear delayed or earlier
 bar_position : The y-position of the bar that the notes travel on
 ```
-
+Chart Parameters
+```
+no_spawn : Array containing the beats where notes stop spawning
+half_spawn : Array containing the beats where half notes spawn
+quarter_spawn : Array containing the beats where quarter notes notes spawn
+eighth_spawn : Array containing the beats where eighth notes spawn
+``` 
+Transitions
+```
+initial_data : The assets to be pulled, loaded, and displayed as soon as the level start
+transitions : This contains all the assets to load on each transition
+last_transition : This is the same as initial data but for the last transition / end of the level
+```
+Post Parameters
+```
+last_beat : An array with a single value containing the INTERGER with the last beat of the song
+post_song_delay : The amount in seconds to wait before the level fades out and goes to the score screen
+```
+Other
+```
+screen_flash : A boolean toggle which determines whether on not the screen will flash white on each transition
+game_over_sound : The sound that plays when a player get a "Game Over"
+```
+## Example
 ```ini
 [EASY]
 
