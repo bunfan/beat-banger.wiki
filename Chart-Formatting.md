@@ -42,6 +42,41 @@ Other
 screen_flash : A boolean toggle which determines whether on not the screen will flash white on each transition
 game_over_sound : The sound that plays when a player get a "Game Over"
 ```
+## Transition Structure
+```ini
+# Initial Data
+
+initial_data = {
+    "note_type": # The type of note to spawn before the song starts # 0 = no notes, 1 = half notes, 2 = quarter notes, 3 = eighth notes
+    "animation": # Path to the sprite sheet located in "/anims/"
+    "sound_fx": # Path to the loop sound effect located in "/sfx/"
+    "looping": # Determines if the animation that's loaded will loop, even without input from the player
+    "background": # Array containing path to background image located in "/textures/"; and whether or no that image is a pattern
+    "voice_bank": # Object containing the path to the voice clip directory; and the frequency the clips should play in the level
+}
+
+# Transition
+
+[Beat Number]:{ # The beat that the transition will take place
+    "animation": # See 'initial_data'
+    "sound_fx": # See 'initial_data'
+    "effects": # The path to the trantition effect sprite sheet located in "/anims/fx"
+    "looping":  # See 'initial_data'
+    "background":  # See 'initial_data'
+    "transition_sound": # Path to the transition sound effect located in "/sfx/"
+    "voice_bank":  # See 'initial_data'
+
+# Last Transition
+
+last_transition = {
+        "animation": # See 'initial_data'
+        "effects": # See 'initial_data'
+        "looping": # See 'initial_data'
+        "background": # See 'initial_data'
+        "transition_sound": # See 'Transition'
+        "climax_sound": # The very last sound that play when the level ends
+}
+```
 ## Example
 ```ini
 [EASY]
