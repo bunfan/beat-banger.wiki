@@ -1,3 +1,11 @@
+# v1.3xx
+
+New Features
+- Mod browser now features meta data with Song and Artist Title. 
+- Gallery/Freestyle mode now available on all levels and mods.
+- Added voice clips support.
+- Added thumbnail support for mods. 
+
 # v1.2
 
 New Features
