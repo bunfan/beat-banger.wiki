@@ -1,4 +1,4 @@
-# v1.3xx
+# v1.3
 
 New Features
 - Mod browser now features meta data with Song and Artist Title. 
