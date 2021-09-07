@@ -12,6 +12,6 @@ When a note is input into beat banger, a sprite sheet is played, beginning with 
 
 ![Bunny and Dog examples](https://i.imgur.com/Y7OD4R5.png)
 
-Frame two through five can be used to convey time within an animation. Some `anims` return very quickly to a neutral position and share similar frames “see example on the right”. Others have each frame be unique to give a longer perceived animation “see example on the left”. If you want to change the speed of which BeatBanger plays your animation, see [Chart Formatting](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting)
+Frame two through five can be used to convey time within an animation. Some `anims` return very quickly to a neutral position and share similar frames ,_see example on the right_. Others have each frame be unique to give a longer perceived animation, _see example on the left_. If you want to change the speed of which BeatBanger plays your animation, see [Chart Formatting](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting)
 
 It is recommended you create your artwork for `anims` in your desired program and then import them into a tool made for Beat Banger. Tools such as [GlueIT](https://github.com/Kavex/GlueIT) and [Beat Wranger](https://jtvjan.nl/tools/beatwrangler.html#start) can both stitch together images compatible for Beat Banger, see below for. GlueIt also supports up to 24 frames, and can be used for the `fx > cum` `anim`.
