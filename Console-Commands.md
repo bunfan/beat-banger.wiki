@@ -25,5 +25,5 @@ You can open the console on the main menu of the game by pressing <kbd>/</kbd>. 
 **OS:**<br />
 * `patreon` : Opens the BunFan patreon page<br />
 
-# Additional Info
-There are other command that can be used but are strictly for development purposes. As these command could permanently break your game :(
+# Legacy Commands
+* `lazybones` : Was replaced by 'handsfree'<br />
