@@ -1,4 +1,4 @@
-## Sprite sheets
+## Sprite Sheets
 
 Beat Banger stages are composed of, what the game refers to as, `anims`.  These `anims` are sprite sheets of simple 6 frame compositions. Beat Banger takes the 6 frames and displays them 1 by 1 (_starting in the top left and ending in the bottom right_) to create an animation. Here is an example of an `anim` separated for each frame.
 
@@ -8,7 +8,7 @@ Note the resolution of the entire `anim` and each sprite. The only exception to 
 
 
 
-## The animation
+## The Animation
 
 When a note is input into beat banger, a sprite sheet is played, beginning with the first frame. This first frame should convey the “beat” within your animation, in other words, a full complete motion. Within frames two to five, the goal is to return to a neutral position and emphasize the motion you desire. Frame six will the last frame seen before a new beat/loop and as such, should loop well into frame 1. Here is an example.
 
