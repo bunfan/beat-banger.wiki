@@ -4,7 +4,7 @@ Beat Banger stages are composed of, what the game refers to as, `anims`.  These 
 
 ![1800x1600 example sprite](https://i.imgur.com/2ydID8u.png)
 
-Note the resolution of the entire `anim` and each sprite. The only exception to this resolution in game version 1.3 is the `fx > cum` `anim` which follows the same frame resolution, but in a composition of 24 frames, not 6, making it `3600 x 3200`. You can find tools that will help with the creation of sprite sheets in the last paragraph of this page.
+Note the resolution of the entire `anim` and each sprite. The only exception to this resolution in game version 1.3 is the `fx` folder `anims` which follows the same frame resolution, but in a composition of 24 frames, not 6, making it `3600 x 3200`. You can find tools that will help with the creation of sprite sheets in the last paragraph of this page.
 
 
 
@@ -16,4 +16,4 @@ When a note is input into beat banger, a sprite sheet is played, beginning with 
 
 Frame two through five can be used to convey time within an animation. Some `anims` return very quickly to a neutral position and share similar frames, _see example on the right_. Others have each frame be unique to give a longer perceived animation, _see example on the left_. If you want to change the speed of which BeatBanger plays your animation, see [Chart Formatting](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting)
 
-It is recommended you create your artwork for `anims` in your desired program and then import them into a tool made for Beat Banger. Tools such as [GlueIT](https://github.com/Kavex/GlueIT) and [Beat Wranger](https://jtvjan.nl/tools/beatwrangler.html#start) can both stitch together images compatible for Beat Banger. GlueIt also supports up to 24 frames, and can be used for the `fx > cum` `anim`.
+It is recommended you create your artwork for `anims` in your desired program and then import them into a tool made for Beat Banger. Tools such as [GlueIT](https://github.com/Kavex/GlueIT) and [Beat Wranger](https://jtvjan.nl/tools/beatwrangler.html#start) can both stitch together images compatible for Beat Banger. GlueIt also supports up to 24 frames, and can be used for the `fx` folder `anims`.
