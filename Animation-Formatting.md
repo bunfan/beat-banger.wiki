@@ -6,6 +6,8 @@ Beat Banger stages are composed of, what the game refers to as, `anims`.  These 
 
 Note the resolution of the entire `anim` and each sprite. The only exception to this resolution in game version 1.3 is the `fx > cum` `anim` which follows the same frame resolution, but in a composition of 24 frames, not 6, making it `3600 x 3200`.
 
+
+
 ## The animation
 
 When a note is input into beat banger, a sprite sheet is played, beginning with the first frame. This first frame should convey the “beat” within your animation, in other words, a full complete motion. Within frames two to five, the goal is to return to a neutral position and emphasize the motion you desire. Frame six will the last frame seen before a new beat/loop and as such, should loop well into frame 1. Here is an example.
