@@ -4,6 +4,9 @@ Beat Banger stages are composed of, what the game refers to as, `anims`.  These 
 
 ![1800x1600 example sprite](https://i.imgur.com/2ydID8u.png)
 
+**This ratio is the most important thing here, whereas the resolution has leeway and can be larger or smaller.**
+
+
 Note the resolution of the entire `anim` and each sprite. The only exception to this resolution in game version 1.3 is the `fx` folder `anims` which follows the same frame resolution, but in a composition of 24 frames, not 6, making it `3600 x 3200`. You can find tools that will help with the creation of sprite sheets in the last paragraph of this page.
 
 
