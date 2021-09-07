@@ -18,12 +18,12 @@ Q : How do I make a mod for Beat Banger?<br />
 <br />
 
 Q : Are there any plans for a mobile version?<br />
-> Maybe in the future
+> There is a Patreon goal of $4,200 USD per month. If reached, development of an Android port will begin.
 
 <br />
 
 Q : Any chances for port on consoles?<br />
-> It's not planned.
+> There is no plan for a console release.
 
 <br />
 
