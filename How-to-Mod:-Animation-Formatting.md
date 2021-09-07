@@ -1,0 +1,19 @@
+## Sprite sheets
+
+Beat Banger stages are composed of, what the game refers to as, `anims`.  These `anims` are sprite sheets of simple 6 frame compositions. Beat Banger takes the 6 frames and displays them 1 by 1 to create an animation. Here is an example of an `anim` separated for each frame.
+
+![](https://imgur.com/a/VOhFSW5)
+
+Note the resolution of the entire `anim` and each sprite. The only exception to this resolution in 1.3 is the `fx > cum` `anim` which follows the same frame resolution, but in a composition of 24 frames, not 6, making it `3600 x 3200`.
+
+## The animation
+
+When a note is input into beat banger, a sprite sheet is played, beginning with the first frame. This first frame should convey the “beat” within your animation, in other words, a full complete motion. Within frames two to five, the goal is to return to a neutral position and emphasize the motion you desire. Frame six will the last frame seen before a new beat/loop and as such, should loop well into frame 1. Here is an example.
+
+![](https://imgur.com/a/VOhFSW5)
+
+Frame two through five can be used to convey time within an animation. Some `anims` return very quickly to a neutral position and share similar frames “see example on the right”. Others have each frame be unique to give a longer perceived animation “see example on the left”. If you want to change the speed of which BeatBanger plays your animation, see [Chart Formatting](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting)
+
+It is recommended you create your artwork for `anims` in your desired program and then import them into a tool made for Beat Banger. Tools such as GlueIT and BeatWranger can both stitch together images compatible for Beat Banger. GlueIt also supports up to 24 frames, and can be used for the `fx > cum` `anim`.
+
+[Beat Wrangler](https://jtvjan.nl/tools/beatwrangler.html#start) [GlueIT](https://github.com/Kavex/GlueIT)
