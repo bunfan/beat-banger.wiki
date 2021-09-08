@@ -14,7 +14,7 @@ When the engine loads a sprite sheet, and in doing so, a frame, the anchor point
 
 Within the `anims` folder, another folder can be created called `fx`. This folder is optional but can add lots of pizazz to your stage. Here is an example of two different `fx` that can be used within 1.3.
 
-![https://i.imgur.com/YFgB3ED.png](Two Dino sprite sheets with fx)
+![Dino sprite sheet with cum fx](https://i.imgur.com/YFgB3ED.png)
 
 On the left is the **Transition Effect* ( see [Chart Formatting](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting) for the code ), which can be played for the first loop of a transition, and the first loop only. It matches an `anims` 6 fps as well as the resolution. On the right is the **Cum Effect**, or **Climax Effect**, which is unique as it can only be used in the `last_transition`. It follows the same resolution per frame but spans a much larger, 6x4 sprite sheet. Just like the **Transition Effect**, this also only plays through once, but the `anim` behind it can be set to loop or remain static in the `chart.cfg`.
 
