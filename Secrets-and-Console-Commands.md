@@ -3,7 +3,7 @@
 ## Usage
 You can open the console on the main menu of the game by pressing <kbd>/</kbd>. You can close the window by hitting enter when there's no text in the input field or by pressing <kbd>/</kbd> again. 
 
-If <kbd>/</kbd> does not bring up the console, try other keys near the <kbd>enter</kbd> key. It depends on your keyboard layout and language, some have found <kbd>~</kbd> or <kbd> \ </kbd> to work.
+If <kbd>/</kbd> does not bring up the console, try other keys near the <kbd>enter</kbd> key. It depends on your keyboard layout and language, some have found <kbd>~</kbd>, <kbd>;</kbd>  or <kbd> \ </kbd> to work.
 
 ## Command List
 
