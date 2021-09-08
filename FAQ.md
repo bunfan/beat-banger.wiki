@@ -18,7 +18,7 @@ Q : How do I make a mod for Beat Banger?<br />
 <br />
 
 Q : Are there any plans for a mobile version?<br />
-> There is a Patreon goal of $4,200 USD per month. If reached, development of an Android port will begin.
+> There is a [Patreon](https://www.patreon.com/komdog/) goal of $4,200 USD per month. If reached, development of an Android port will begin.
 
 <br />
 
