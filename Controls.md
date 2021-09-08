@@ -3,27 +3,27 @@
 ## Main Menu
 <kbd>&#8593;</kbd> <kbd>&#8595;</kbd> – Navigate up and down <br />
 
-</kbd>Z<kbd> - Accept
+<kbd>Z</kbd> - Accept <br />
 
-</kbd>X<kbd> - Back
+<kbd>X</kbd> - Back <br />
 
-</kbd>/<kbd> - Command console 
+<kbd>/</kbd> - Command console <br />
 
-</kbd>enter<kbd> - Execute command
+<kbd>enter</kbd> - Execute command <br />
 
 
 ## Level Select
 
-</kbd>/<kbd> - Enter Gallery/Freeplay mode
+<kbd> / </kbd> - Enter Gallery/Freeplay mode <br />
  
 
 
 ## Playing
 
-</kbd>Z<kbd> - Slow note
+<kbd>Z</kbd> - Slow note <br />
 
-</kbd>X<kbd> - Normal note
+<kbd>X</kbd> - Normal note <br />
 
-</kbd>C<kbd> - Fast Note
+<kbd>C</kbd> - Fast Note <br />
 
-</kbd>esc<kbd> - Pause menu
+<kbd>esc</kbd> - Pause menu <br />
