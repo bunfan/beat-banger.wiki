@@ -18,6 +18,7 @@ Note Control Parameters
 bpm : The beats per minute of the previously selected song used to control note speed
 note_offset : A manual offset to allow for making notes appear delayed or earlier
 bar_position : The y-position of the bar that the notes travel on
+background : Includes the path to the background texture and controls whether or not it is dynamic
 ```
 Chart Parameters
 ```
@@ -29,8 +30,12 @@ eighth_spawn : Array containing the beats where eighth notes spawn
 Transitions
 ```
 initial_data : The assets to be pulled, loaded, and displayed as soon as the level start
-transitions : This contains all the assets to load on each transition
+animation : The path to the anim sprite sheet
+effects : This contains all the assets to load on each transition
 last_transition : This is the same as initial data but for the last transition / end of the level
+climax_sound : This is the sound heard in the `last_transition`
+looping : This dictates whether or not the animation continues without player input or notes
+voice_bank : The folder name and interval for voice frequency
 ```
 Post Parameters
 ```
