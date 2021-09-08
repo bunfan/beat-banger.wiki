@@ -13,7 +13,7 @@ Q : What engine does the game run on?<br />
 <br />
 
 Q : How do I make a mod for Beat Banger?<br />
-> Read the [How To Mod](https://github.com/bunfan/beat-banger-public/wiki/How-To-Mod) page.
+> Read the [How To Mod](https://github.com/bunfan/beat-banger-modding-tool/wiki/Using-Beat-Banger-Modding-Tool-1.3-and-before.) page.
 
 <br />
 
