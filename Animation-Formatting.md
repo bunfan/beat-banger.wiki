@@ -23,7 +23,7 @@ On the left is the **Transition Effect**, coded as `effects`, which can be playe
 
 ## The Animation
 
-When a note is input into beat banger, a sprite sheet is played, beginning with the first frame. This first frame should convey the “beat” within your animation, in other words, a full complete motion. Within frames two to five, the goal is to return to a neutral position and emphasize the motion you desire. Frame six will the last frame seen before a new beat/loop and as such, should loop well into frame 1. Here is an example.
+When a note is input into beat banger, a sprite sheet is played, beginning with the first frame. This first frame should convey the “beat” within your animation, in other words, a full complete motion. Within frames two to five, the goal is to return to a neutral position and emphasize the motion you desire. Frame six will be the last frame seen before a new beat/loop and as such, should loop well into frame 1. Here is an example.
 
 ![Bunny and Dog examples](https://i.imgur.com/Y7OD4R5.png)
 
