@@ -10,6 +10,13 @@ Beat Banger stages are composed of, what the game refers to as, `anims`.  These 
 When the engine loads a sprite sheet, and in doing so, a frame, the anchor point will always be the center of the frame. This is why having the correct resolution is important. Too big of a resolution will make a zoomed in and off screen animation, too small will have empty areas around it. The only exception to this resolution rule in the base game version 1.3 is the `fx` folder inside `anims` which follows the same frame resolution and ratio, but in a composition of 24 frames, not 6, making it a recommended minimum of `3600 x 3200`. You can find tools that will help with the creation of sprite sheets in the last paragraph of this page.
 
 
+## The Fx Folder
+
+Within the `anims` folder, another folder can be created called `fx`. This folder is optional but can add lots of pizazz to your stage. Here is an example of two different `fx` that can be used within 1.3.
+
+![https://i.imgur.com/YFgB3ED.png](Two Dino sprite sheets with fx)
+
+On the left is the **Transition Effect* ( see [Chart Formatting](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting) for the code ), which can be played for the first loop of a transition, and the first loop only. It matches an `anims` 6 fps as well as the resolution. On the right is the **Cum Effect**, or **Climax Effect**, which is unique as it can only be used in the `last_transition`. It follows the same resolution per frame but spans a much larger, 6x4 sprite sheet. Just like the **Transition Effect**, this also only plays through once, but the `anim` behind it can be set to loop or remain static in the `chart.cfg`.
 
 ## The Animation
 
