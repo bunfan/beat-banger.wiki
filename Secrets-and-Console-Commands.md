@@ -11,7 +11,7 @@ If <kbd>/</kbd> does not bring up the console, try other keys near the <kbd>ente
 * `freecandy` : Unlocks all levels<br />
 * `resetdata` : Locks all levels<br />
 * `handsfree` : Toggles "Autoplay" Mode<br />
-* `demogang` : The second step to unlock the secret stage, see 
+* `demogang` : The second step to unlock the secret level, see [Komdog Level](https://github.com/bunfan/beat-banger-public/wiki/Secrets-and-Console-Commands#komdog-level)<br />
 
 **Debugging:**<br />
 * `debug` : Toggles "Debug" mode<br />
