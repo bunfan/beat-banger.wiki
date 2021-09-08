@@ -11,6 +11,7 @@ If <kbd>/</kbd> does not bring up the console, try other keys near the <kbd>ente
 * `freecandy` : Unlocks all levels<br />
 * `resetdata` : Locks all levels<br />
 * `handsfree` : Toggles "Autoplay" Mode<br />
+* `demogang` : The second step to unlock the secret stage, see 
 
 **Debugging:**<br />
 * `debug` : Toggles "Debug" mode<br />
