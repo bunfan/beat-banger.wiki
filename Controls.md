@@ -5,7 +5,7 @@
 
 <kbd>X</kbd> - Back <br />
 
-<kbd>/</kbd> - Command console <br />
+<kbd>/</kbd> - Command console <br /> If this does not bring up the console, see [Commands ](https://github.com/bunfan/beat-banger-public/wiki/Secrets-and-Console-Commands)
 
 <kbd>enter</kbd> - Execute command <br />
 
