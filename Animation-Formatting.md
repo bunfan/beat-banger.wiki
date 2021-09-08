@@ -12,7 +12,7 @@ When the engine loads a sprite sheet, and in doing so, a frame, the anchor point
 
 ## The Fx Folder
 
-Within the `anims` folder, another folder can be created called `fx`. This folder is optional but can add lots of pizazz to your stage. Here is an example of two different `fx` that can be used within 1.3.
+Within the `anims` folder, another folder can be created called `fx`. This folder is optional but can add lots of pizazz to your stage. Here is an example of two different `fx` that can be used within 1.3. The Art below the effects is purely for demonstration purposes, and the actual `fx` sheets should only have the desired effects shown. 
 
 ![Dino sprite sheet with cum fx](https://i.imgur.com/YFgB3ED.png)
 
