@@ -1,5 +1,3 @@
-# Controls
-
 ## Main Menu
 <kbd>&#8593;</kbd> <kbd>&#8595;</kbd> – Navigate up and down <br />
 
