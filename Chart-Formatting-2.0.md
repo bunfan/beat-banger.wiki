@@ -2,9 +2,9 @@
 # Meta Structure
 The meta is used to label and index the level.
 ```ini
-index = This value, 0 onward, is the sorting order for items in the campaign
-name = This is the shown label of the mod, rather than using the folder name
-song_path = This is the path of the desired ogg song
+index = # This value, 0 onward, is the sorting order for items in the campaign
+name = # This is the shown label of the mod, rather than using the folder name
+song_path = # This is the path of the desired ogg song
 ```
 # Notes structure
 Beat Banger no longer generate notes from the last event note automatically. Each and every note has its own bracket. Every note bracket should be within the same row in the the config. `Anim` speed is now independent from which note is input, and now has its own value instead.
@@ -12,15 +12,15 @@ Beat Banger no longer generate notes from the last event note automatically. Eac
 Default Keyboard Controls hold these `Note Values`
 `Z = 0` `X = 1` `C = 2` `V = 3`
 
-notes=[ Within a larger set of brackets, should be every single beat event ]
+notes=[ # Within a larger set of brackets, should be every single beat event ]
 Example beat event [ A, B, C ]
 Value A: This is the beat you want a note on. 
 Value B: This is the Note Value, in other words, the button input needed
 Value C: This is the anim animation speed, 0 being default 
 
 colors = These following values change the colors of the note types
-`outline`: [This is the R,G,B,Alpha values for the notes outlines]
-`Note Value`: [This is the R,G,B,Alpha values for the notes themselves, a seperate line for each note]
+`outline`: [ # This is the R,G,B,Alpha values for the notes outlines]
+`Note Value`: [ # This is the R,G,B,Alpha values for the notes themselves, a seperate line for each note]
 
 ```
 There is no value to set a `no_beat` beat, rather a gap between two beat events will serve that purpose. The looping speed during the `no_beat` area is set with `Value C` and whether or not it loops on its own is set within `Transistions`.
