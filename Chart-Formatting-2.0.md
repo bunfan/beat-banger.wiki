@@ -22,9 +22,9 @@ colors = These following values change the colors of the note types
 `outline`: [This is the R,G,B,Alpha values for the notes outlines]
 `Note Value`: [This is the R,G,B,Alpha values for the notes themselves, a seperate line for each note]
 
-
-
 ```
+There is no value to set a `no_beat` beat, rather a gap between two beat even will serve that purpose. The looping speed during the `no_beat` area is set with `Value C` and whether or not it looks on its own is set within `Transistions`.
+
 # Settings Structure
 ```ini
 frame_rate = This value tells BeatBanger how many frames your `anim` has. The standard has 6, a 3 by 2 grid
