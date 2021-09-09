@@ -23,7 +23,7 @@ colors = These following values change the colors of the note types
 `Note Value`: [This is the R,G,B,Alpha values for the notes themselves, a seperate line for each note]
 
 ```
-There is no value to set a `no_beat` beat, rather a gap between two beat even will serve that purpose. The looping speed during the `no_beat` area is set with `Value C` and whether or not it looks on its own is set within `Transistions`.
+There is no value to set a `no_beat` beat, rather a gap between two beat events will serve that purpose. The looping speed during the `no_beat` area is set with `Value C` and whether or not it loops on its own is set within `Transistions`.
 
 # Settings Structure
 ```ini
