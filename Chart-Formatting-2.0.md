@@ -18,7 +18,7 @@ Value A: This is the beat you want a note on.
 Value B: This is the Note Value, in other words, the button input needed
 Value C: This is the anim animation speed, 0 being default 
 
-colors = These following values change the colors of the note types
+colors = # These following values change the colors of the note types
 `outline`: [ # This is the R,G,B,Alpha values for the notes outlines]
 `Note Value`: [ # This is the R,G,B,Alpha values for the notes themselves, a seperate line for each note]
 
