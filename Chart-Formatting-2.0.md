@@ -28,26 +28,26 @@ There is no value to set a `no_beat` beat, rather a gap between two beat events 
 # Settings Structure
 These settings define the specifics of the level and mechanics of a charts bpm, as well as some aesthetic settings.
 ```ini
-frame_rate = This value tells BeatBanger how many frames your `anim` has. The standard has 6, a 3 by 2 grid
-starting_beat = This beat value is what the first possible beat event starts with
-music_volume = This controls the default music volume for the stage
-sfx_volume = This controls the default sound effects volume for the stage
-voice_volume = This controls the default voice bank volume for the stage
-bar_position = This is the Y position of the Beat Bar
-screen_flash = This says whether or not the screen flashes on a transition
-play_section_sound = This says whether or not the selection sounds plays from the mod menu
-game_over_sound = This is the path to the sound byte played when losing a level
-post_song_delay = This is the amount of seconds the chart waits before returning you when you complete a level
-bpm_list = { The bpm_list holds the variable bpm values and there timings
+frame_rate = # This value tells BeatBanger how many frames your `anim` has. The standard has 6, a 3 by 2 grid
+starting_beat = # This beat value is what the first possible beat event starts with
+music_volume = # This controls the default music volume for the stage
+sfx_volume = # This controls the default sound effects volume for the stage
+voice_volume = # This controls the default voice bank volume for the stage
+bar_position = # This is the Y position of the Beat Bar
+screen_flash = # This says whether or not the screen flashes on a transition
+play_section_sound = # This says whether or not the selection sounds plays from the mod menu
+game_over_sound = # This is the path to the sound byte played when losing a level
+post_song_delay = # This is the amount of seconds the chart waits before returning you when you complete a level
+bpm_list = { # The bpm_list holds the variable bpm values and there timings
     "initial":{
-        "bpm": The desired bpm from the beginning of the level, 
-        "loop_speed": Then looping animation from the beginning of the level,
-        "note_offset": The note offset from the beginning of the level,
+        "bpm": # The desired bpm from the beginning of the level, 
+        "loop_speed": # Then looping animation from the beginning of the level,
+        "note_offset": # The note offset from the beginning of the level,
     },
     beat:{
-        "bpm": The bpm beginning at the beatnumber above, 
-        "loop_speed": The loop_speed beginning at the beat chosen above,
-        "note_offset": The note offset beginning at the beatnumber above,
+        "bpm": # The bpm beginning at the beatnumber above, 
+        "loop_speed": # The loop_speed beginning at the beat chosen above,
+        "note_offset": # The note offset beginning at the beatnumber above,
     },
 }
 ```
