@@ -1,6 +1,6 @@
 # Beat Banger wiki
 
-A new 2.0 page and Common Bug FAQs are in the works. <3
+More graphics, an improved 2.0 page, and a bug fixes page are all in progress.
 
 ### Pages
 [FAQ](https://github.com/bunfan/beat-banger-public/wiki/FAQ)<br />
