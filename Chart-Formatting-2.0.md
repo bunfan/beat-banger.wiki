@@ -1,5 +1,45 @@
      THIS PAGE IS A WORK IN PROGRESS! INFORMATION HERE MAY NOT BE 100% ACCURATE
+# Meta Structure
+```
+The meta is used to label and and index the mod or level.
+```ini
+index = This value, 0 onward, is the sorting order for main stages
+name = "This is the shown label of the mod, rather than the folder name"
+song_path = "This is the path of the desired ogg song"
+```
+```
+# Notes structure
+```
+Beat Banger no longer generate notes from the last event note automatically. Each and every note has its own bracket. Every note bracket should be within the same row in the the config. 
 
+```
+# Settings Structure
+```
+```ini
+frame_rate = This value 
+starting_beat = This beat value is what the first possible beat event starts with
+music_volume = This controls the default music volume for the stage
+sfx_volume = This controls the default sound effects volume for the stage
+voice_volume = This controls the default voice bank volume for the stage
+bar_position = This is the Y position of the Beat Bar
+screen_flash = This says whether or not the screen flashes on a transition
+play_section_sound = This says whether or not the selection sounds plays from the mod menu
+game_over_sound = This is the path to the sound byte played when losing a level
+post_song_delay = This is the amount of seconds the chart waits before returning you when you complete a level
+bpm_list = { The bpm_list holds the variable bpm values and there timings
+    "initial":{
+        "bpm": The desired bpm from the beginning of the level, 
+        "loop_speed": Then looping animation from the beginning of the level,
+        "note_offset": The note offset from the beginning of the level,
+    },
+    beatnumber:{
+        "bpm": The bpm beginning at the beatnumber above, 
+        "loop_speed": The loop_speed beginning at the beatnumber above,
+        "note_offset": The note offset beginning at the beatnumber above,
+    },
+}
+```
+```
 # Transition Structure
 Below are all possible parameters for each type of transition object / section you can utilize. Some of these parameters are required, but some can be omitted from the chart without breaking anything. Omitting non-required parameters will cause the game so set them to a default value.
 
