@@ -16,7 +16,7 @@ Beat Banger no longer generate notes from the last event note automatically. Eac
 # Settings Structure
 ```
 ```ini
-frame_rate = This value 
+frame_rate = This value tells BeatBanger how many frames your `anim` has
 starting_beat = This beat value is what the first possible beat event starts with
 music_volume = This controls the default music volume for the stage
 sfx_volume = This controls the default sound effects volume for the stage
