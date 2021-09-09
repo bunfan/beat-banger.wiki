@@ -28,7 +28,7 @@ effects : # The path to the trantition effect sprite sheet located in "/anims/fx
 transition_sound : # Path to the transition sound effect located in "/sfx/"
 flip_on_loop : # Causes the image to flip on every animation loop
 ```
-# Last Transition
+### Last Transition
 ```ini
 # Params included from transitions
 animation 
