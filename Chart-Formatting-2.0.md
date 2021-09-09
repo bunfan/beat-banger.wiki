@@ -7,7 +7,7 @@ name = This is the shown label of the mod, rather than using the folder name
 song_path = This is the path of the desired ogg song
 ```
 # Notes structure
-Beat Banger no longer generate notes from the last event note automatically. Each and every note has its own bracket. Every note bracket should be within the same row in the the config. `anim` speed is now independent from which note is input, and now has its own value instead.
+Beat Banger no longer generate notes from the last event note automatically. Each and every note has its own bracket. Every note bracket should be within the same row in the the config. `Anim` speed is now independent from which note is input, and now has its own value instead.
 ```ini
 Default Keyboard Controls hold these `Note Values`
 `Z = 0`
