@@ -1,12 +1,10 @@
      THIS PAGE IS A WORK IN PROGRESS! INFORMATION HERE MAY NOT BE 100% ACCURATE
 # Meta Structure
-```
-The meta is used to label and and index the mod or level.
+The meta is used to label and index the level.
 ```ini
-index = This value, 0 onward, is the sorting order for main stages
-name = "This is the shown label of the mod, rather than the folder name"
-song_path = "This is the path of the desired ogg song"
-```
+index = This value, 0 onward, is the sorting order for items in the campaign
+name = This is the shown label of the mod, rather than using the folder name
+song_path = This is the path of the desired ogg song
 ```
 # Notes structure
 ```
