@@ -16,7 +16,7 @@ Default Keyboard Controls hold these `Note Values`
 `V = 3`
 
 notes=[ Within a larger set of brackets, should be every single beat event ]
-**Example beat event** [ A, B, C ]
+Example beat event [ A, B, C ]
 Value A: This is the beat you want a note on. 
 Value B: This is the `Note Value`, in other words, the button input needed
 Value C: This is the `anim` animation speed, 0 being default <br />
