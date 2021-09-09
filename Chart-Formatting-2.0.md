@@ -26,7 +26,7 @@ colors = These following values change the colors of the note types
 There is no value to set a `no_beat` beat, rather a gap between two beat events will serve that purpose. The looping speed during the `no_beat` area is set with `Value C` and whether or not it loops on its own is set within `Transistions`.
 
 # Settings Structure
-These settings define the specifics of the level and mechanics of a chart.
+These settings define the specifics of the level and mechanics of a charts bpm, as well as some aesthetic settings.
 ```ini
 frame_rate = This value tells BeatBanger how many frames your `anim` has. The standard has 6, a 3 by 2 grid
 starting_beat = This beat value is what the first possible beat event starts with
