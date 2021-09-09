@@ -8,7 +8,7 @@ song_path = This is the path of the desired ogg song
 ```
 # Notes structure
 Beat Banger no longer generate notes from the last event note automatically. Each and every note has its own bracket. Every note bracket should be within the same row in the the config. `anim` speed is now independent from which note is input, and now has its own value instead.
-```
+```ini
 Default Keyboard Controls hold these `Note Values`
 `Z = 0`
 `X = 1`
@@ -29,7 +29,6 @@ colors = These following values change the colors of the note types
 
 ```
 # Settings Structure
-```
 ```ini
 frame_rate = This value tells BeatBanger how many frames your `anim` has
 starting_beat = This beat value is what the first possible beat event starts with
@@ -54,7 +53,7 @@ bpm_list = { The bpm_list holds the variable bpm values and there timings
     },
 }
 ```
-```
+
 # Transition Structure
 Below are all possible parameters for each type of transition object / section you can utilize. Some of these parameters are required, but some can be omitted from the chart without breaking anything. Omitting non-required parameters will cause the game so set them to a default value.
 
