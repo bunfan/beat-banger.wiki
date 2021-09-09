@@ -30,7 +30,7 @@ colors = These following values change the colors of the note types
 ```
 # Settings Structure
 ```ini
-frame_rate = This value tells BeatBanger how many frames your `anim` has
+frame_rate = This value tells BeatBanger how many frames your `anim` has. The standard has 6, a 3 by 2 grid
 starting_beat = This beat value is what the first possible beat event starts with
 music_volume = This controls the default music volume for the stage
 sfx_volume = This controls the default sound effects volume for the stage
