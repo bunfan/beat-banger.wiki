@@ -45,7 +45,7 @@ bpm_list = { # The bpm_list holds the variable bpm values and there timings
         "note_offset": # The note offset from the beginning of the level,
     },
     beat:{
-        "bpm": # The bpm beginning at the beatnumber above, 
+        "bpm": # The bpm beginning at the beat above, 
         "loop_speed": # The loop_speed beginning at the beat chosen above,
         "note_offset": # The note offset beginning at the beatnumber above,
     },
