@@ -45,7 +45,7 @@ Bug : My mods aren't showing up! ( 1.3 )
 <br />
 
 Bug : There's no audio.
-> There is a feature to control audio in game, with <kbp>-<kpb/> and <kbp>+<kpb/>. If that does not work, try a fresh install of BeatBanger. If the issue persists, the issue resides outside of BB.
+> There is a feature to control audio in game, with <kbp> - </kpb> and <kbp> + </kpb>. If that does not work, try a fresh install of BeatBanger. If the issue persists, the issue resides outside of BB.
 
 <br />
 
