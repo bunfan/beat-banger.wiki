@@ -10,7 +10,7 @@
 <kbd>enter</kbd> - Execute command <br />
 
 <kbd>-</kbd> and <kbd>+</kbd> - Volume up and down <br />
-# works on any screen
+> works on any screen
 
 ## Level Select
 
