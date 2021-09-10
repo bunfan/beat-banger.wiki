@@ -5,7 +5,7 @@ More graphics, an improved 2.0 page, and a bug fixes page are all in progress!
 
 ## Pages
 
-[FAQ](https://github.com/bunfan/beat-banger-public/wiki/FAQ)<br />
+[FAQ and Bugfixes](https://github.com/bunfan/beat-banger-public/wiki/FAQ)<br />
 
 [Controls](https://github.com/bunfan/beat-banger-public/wiki/Controls)<br />
 
