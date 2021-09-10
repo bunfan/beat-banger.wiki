@@ -9,7 +9,7 @@ More graphics, an improved 2.0 page, and a bug fixes page are all in progress!
 
 **[Controls](https://github.com/bunfan/beat-banger-public/wiki/Controls)<br />**
 
-*[ChangeLog](https://github.com/bunfan/beat-banger-public/wiki/ChangeLog)<br />*
+**[ChangeLog](https://github.com/bunfan/beat-banger-public/wiki/ChangeLog)<br />**
 
 **[How To Mod with BBMT](https://github.com/bunfan/beat-banger-modding-tool/wiki/Using-Beat-Banger-Modding-Tool-1.3-and-before.)<br />**
 
