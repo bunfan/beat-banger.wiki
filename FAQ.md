@@ -44,10 +44,10 @@ Bug : My mods aren't showing up! ( 1.3 )
 
 <br />
 
-Bug : There no audio.
+Bug : There's no audio.
 > There is a feature to control audio in game, with <kbp>-<kpb/> and <kbp>+<kpb/>. If that does not work, try a fresh install of BeatBanger. If the issue persists, the issue resides outside of BB.
 
 <br />
 
-Bug : The mod screen scrolls too fast :(
+Bug : The mod screen scrolls too fast. :(
 > This is a known issue and will be addressed soon. Until then it can be fixed by capping the frame rate of Godot/Beat Banger. This can be done by many means like DXtory or your GPU's control panel.
