@@ -1,8 +1,9 @@
 # Beat Banger wiki
 
-More graphics, an improved 2.0 page, and a bug fixes page are all in progress.
+More graphics, an improved 2.0 page, and a bug fixes page are all in progress! 
+                                         - Grames <3
 
-### Pages
+## Pages
 [FAQ](https://github.com/bunfan/beat-banger-public/wiki/FAQ)<br />
 [Controls](https://github.com/bunfan/beat-banger-public/wiki/Controls)<br />
 [ChangeLog](https://github.com/bunfan/beat-banger-public/wiki/ChangeLog)<br />
@@ -12,7 +13,7 @@ More graphics, an improved 2.0 page, and a bug fixes page are all in progress.
 [How To Mod: Animation Formatting](https://github.com/bunfan/beat-banger-public/wiki/Animation-Formatting)<br />
 [Secrets and Console Commands](https://github.com/bunfan/beat-banger-public/wiki/Secrets-and-Console-Commands)
 
-### Links
+## Links
 [Download The Game](https://bunfan-games.itch.io/beat-banger)<br />
 [Community Discord](https://discord.gg/HHFAFUCv8e)<br />
 [Support the Patreon](https://www.patreon.com/komdog)
