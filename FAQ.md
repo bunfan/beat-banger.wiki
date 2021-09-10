@@ -37,13 +37,17 @@ Q : Where can I find the player created mods for the game?
 
 ## Common Bug Fixes
 
-Bug : My mods aren't showing up! ( 1.3 )
-> The path to the `chart.cfg` file should appear as such, `BeatBangerFolder > mods > yourmod `. If your mod is any deeper than one folder, it will no show up. If this does not fix it, double check that your `meta` and `chart` configs have the correct labels for the browser, more info can be found [here](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3).
+<br />
 
+Bug : My mods aren't showing up! ( 1.3 )
+> The path to the `chart.cfg` file should appear as such, `BeatBangerFolder > mods > yourmod `. If your mod is any deeper than one folder, it will no show up. If this does not fix it, double check that your `meta` and `chart` configs have the correct labels for the browser, more info can be found [here](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3).\
+
+<br />
 
 Bug : There no audio.
 > There is a feature to control audio in game, with <kbp>-<kpb/> and <kbp>+<kpb/>. If that does not work, try a fresh install of BeatBanger. If the issue persists, the issue resides outside of BB.
 
+<br />
 
 Bug : The mod screen scrolls too fast :(
 > This is a known issue and will be addressed soon. Until then it can be fixed by capping the frame rate of Godot/Beat Banger. This can be done by many means like DXtory or your GPU's control panel.
