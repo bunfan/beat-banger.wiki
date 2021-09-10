@@ -35,6 +35,8 @@ Q : Where can I find the demo version of the game?
 Q : Where can I find the player created mods for the game?
 > Within our [Discord Server](discord.gg/HHFAFUCv8e) is a channel for mod creation, discussion, and upload.
 
+<br />
+
 ## Common Bug Fixes
 
 <br />
