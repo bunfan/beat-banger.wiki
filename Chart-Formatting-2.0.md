@@ -57,16 +57,16 @@ Below are all possible parameters for each type of transition object / section y
 
 ### Initial Data Object
 ```ruby
-animation : # Path to the sprite sheet located in "/anims/"
-sound_fx : # Path to the loop sound effect located in "/sfx/"
-looping : # Determines if the animation that's loaded will loop, even without input from the player
-background : # Array containing path to background image located in "/textures/"; and whether or no that image is a pattern
-transform : # The position / scale of the animation sprite sheet loaded
-voice_bank : # Object containing the path to the voice clip directory; and the frequency the clips should play in the level
+animation : # Path to the sprite sheet located in "/anims/"<br />
+sound_fx : # Path to the loop sound effect located in "/sfx/"<br />
+looping : # Determines if the animation that's loaded will loop, even without input from the player<br />
+background : # Array containing path to background image located in "/textures/"; and whether or no that image is a pattern<br />
+transform : # The position / scale of the animation sprite sheet loaded<br />
+voice_bank : # Object containing the path to the voice clip directory; and the frequency the clips should play in the level<br />
 ```
 
 ### Transition Object
-```ini
+```ruby
 # Params included from initial_data
 animation
 sound_fx
@@ -81,7 +81,7 @@ transition_sound : # Path to the transition sound effect located in "/sfx/"
 flip_on_loop : # Causes the image to flip on every animation loop
 ```
 ### Last Transition
-```ini
+```ruby
 # Params included from transitions
 animation 
 looping 
