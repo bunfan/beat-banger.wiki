@@ -56,7 +56,7 @@ bpm_list = { # The bpm_list holds the variable bpm values and there timings
 Below are all possible parameters for each type of transition object / section you can utilize. Some of these parameters are required, but some can be omitted from the chart without breaking anything. Omitting non-required parameters will cause the game so set them to a default value.
 
 ### Initial Data Object
-```ini
+```ruby
 animation : # Path to the sprite sheet located in "/anims/"
 sound_fx : # Path to the loop sound effect located in "/sfx/"
 looping : # Determines if the animation that's loaded will loop, even without input from the player
