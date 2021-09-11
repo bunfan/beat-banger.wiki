@@ -1,4 +1,4 @@
-**# Beat Banger wiki
+# Beat Banger wiki
 
 More graphics, an improved 2.0 page, and a bug fixes page are all in progress! 
                                          - Grames <3
