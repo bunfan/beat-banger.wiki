@@ -16,7 +16,7 @@ Default Keyboard Controls hold these `Note Values`
 ### Beats
 
 ```ini
-notes=[ # Within a larger set of brackets, should be every single beat event ]
+notes=[ # Every single beat event should be within a set of brackets ]
 Example beat event [ A, B, C ]
 Value A: This is the beat you want a note on. 
 Value B: This is the Note Value, in other words, the button input needed
