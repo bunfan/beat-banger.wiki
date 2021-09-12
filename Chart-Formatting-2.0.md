@@ -13,7 +13,7 @@ Default Keyboard Controls hold these `Note Values`
 `Z = 0` `X = 1` `C = 2` `V = 3`
 ```
 
-## Beats
+### Beats
 
 ```ini
 notes=[ # Within a larger set of brackets, should be every single beat event ]
@@ -23,7 +23,7 @@ Value B: This is the Note Value, in other words, the button input needed
 Value C: This is the anim animation speed, 0 being default 
 ```
 
-## Vanity
+### Vanity
 
 ```ini
 colors = # These following values change the colors of the note types
