@@ -23,7 +23,7 @@ Value B: This is the Note Value, in other words, the button input needed
 Value C: This is the anim animation speed, 0 being default 
 ```
 
-##Vanity
+## Vanity
 
 ```ini
 colors = # These following values change the colors of the note types
