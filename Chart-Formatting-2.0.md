@@ -11,19 +11,27 @@ Beat Banger no longer generate notes from the last event note automatically. Eac
 ```ini
 Default Keyboard Controls hold these `Note Values`
 `Z = 0` `X = 1` `C = 2` `V = 3`
+```
 
+## Beats
+
+```ini
 notes=[ # Within a larger set of brackets, should be every single beat event ]
 Example beat event [ A, B, C ]
 Value A: This is the beat you want a note on. 
 Value B: This is the Note Value, in other words, the button input needed
 Value C: This is the anim animation speed, 0 being default 
+```
 
+##Vanity
+
+```ini
 colors = # These following values change the colors of the note types
 `outline`: [ # This is the R,G,B,Alpha values for the notes outlines]
 `Note Value`: [ # This is the R,G,B,Alpha values for the notes themselves, a seperate line for each note]
-
 ```
-There is no value to set a `no_beat` beat, rather a gap between two beat events will serve that purpose. The looping speed during the `no_beat` area is set with `Value C` and whether or not it loops on its own is set within `Transistions`.
+
+There is no value for a `no_beat` beat, rather a gap between two beat events will serve that purpose. The looping speed during the `no_beat` area is set with `Value C` and whether or not it loops on its own is set within `Transistions`.
 
 # Settings Structure
 These settings define the specifics of the level and mechanics of a charts bpm, as well as some aesthetic settings.
