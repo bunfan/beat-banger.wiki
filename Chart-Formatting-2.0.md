@@ -53,16 +53,16 @@ voice_volume = # This controls the default voice bank volume for the stage
 ```ini
 starting_beat = # This beat value is what the first possible beat event starts with
 post_song_delay = # This is the amount of seconds the chart waits before returning you when you complete a level
-bpm_list = { # The bpm_list holds the variable bpm values and there timings
+bpm_list = { # The bpm_list holds the variable bpm values and their timings
     "initial":{
         "bpm": # The desired bpm from the beginning of the level, 
         "loop_speed": # Then looping animation from the beginning of the level,
         "note_offset": # The note offset from the beginning of the level,
     },
-    beat:{
-        "bpm": # The bpm beginning at the beat above, 
-        "loop_speed": # The loop_speed beginning at the beat chosen above,
-        "note_offset": # The note offset beginning at the beatnumber above,
+    beat:{ # optional, only needed if variable bpm
+        "bpm": # The bpm beginning at the beat before this bracket, 
+        "loop_speed": # The loop_speed beginning at the beat before this bracket,
+        "note_offset": # The note offset beginning at the beat before this bracket,
     },
 }
 ```
