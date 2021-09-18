@@ -15,7 +15,7 @@
 ## Level Select
 
 <kbd> / </kbd> - Enter Gallery/Freeplay mode <br />
- 
+> further instructions are then on screen
 
 
 ## Playing
