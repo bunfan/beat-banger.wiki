@@ -6,7 +6,7 @@
 <kbd>X</kbd> - Back <br />
 
 <kbd>/</kbd> - Command console <br /> 
-> If this does not bring up the console, see [Commands ](https://github.com/bunfan/beat-banger-public/wiki/Secrets-and-Console-Commands)
+> If this does not bring up the console, see [Commands](https://github.com/bunfan/beat-banger-public/wiki/Secrets-and-Console-Commands) for more options
 
 <kbd>enter</kbd> - Execute command <br />
 
@@ -16,7 +16,7 @@
 ## Level Select
 
 <kbd> / </kbd> - Enter Gallery/Freeplay mode <br />
-> further instructions are then on screen. If <kbd> / </kbd> does not open gallery mode, check [Commands](https://github.com/bunfan/beat-banger-public/wiki/Secrets-and-Console-Commands) for more options.
+> further instructions are then on screen. If <kbd> / </kbd> does not open gallery mode, see [Commands](https://github.com/bunfan/beat-banger-public/wiki/Secrets-and-Console-Commands) for more options.
 
 
 ## Playing
