@@ -53,3 +53,8 @@ Bug : There's no audio.
 
 Bug : The mod screen scrolls too fast. :(
 > This is a known issue and will be addressed soon. Until then it can be fixed by capping the frame rate of Godot/Beat Banger. This can be done by many means like DXtory or your GPU's control panel.
+
+<br />
+
+Bug : I can't get the console open or find it.
+> Check [the command list](https://www.amazon.com/dp/B08S3PKK95/ref=cm_sw_r_apan_glt_fabc_QXM9PFWGHED2AQ463A05?_encoding=UTF8&psc=1) for more info.
