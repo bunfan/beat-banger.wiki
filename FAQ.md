@@ -2,6 +2,11 @@
 
 <br />
 
+Q : Where is gallery mode and free-play <br />
+> [Here](https://github.com/bunfan/beat-banger-public/wiki/Controls)
+
+<br />
+
 Q : What was the main inspiration behind the idea of Beat Banger?<br />
 > I thought the idea was fun
 
