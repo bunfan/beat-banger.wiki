@@ -2,8 +2,8 @@
 
 <br />
 
-Q : Where is gallery mode and free-play <br />
-> [Here](https://github.com/bunfan/beat-banger-public/wiki/Controls)
+Q : Where is gallery mode and auto-play <br />
+> [Gallery mode](https://github.com/bunfan/beat-banger-public/wiki/Controls) and [Auto-play](https://github.com/bunfan/beat-banger-public/wiki/Secrets-and-Console-Commands)
 
 <br />
 
