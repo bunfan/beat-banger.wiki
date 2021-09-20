@@ -57,4 +57,4 @@ Bug : The mod screen scrolls too fast. :(
 <br />
 
 Bug : I can't get the console open or find it.
-> Check [the command list](https://www.amazon.com/dp/B08S3PKK95/ref=cm_sw_r_apan_glt_fabc_QXM9PFWGHED2AQ463A05?_encoding=UTF8&psc=1) for more info.
+> Check [the command list](https://github.com/bunfan/beat-banger-public/wiki/Secrets-and-Console-Commands) for more info.
