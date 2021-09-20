@@ -15,7 +15,7 @@
 ## Level Select
 
 <kbd> / </kbd> - Enter Gallery/Freeplay mode <br />
-> further instructions are then on screen
+> further instructions are then on screen. If '/' does not open gallery mode, check [Commands](https://github.com/bunfan/beat-banger-public/wiki/Secrets-and-Console-Commands) for more options.
 
 
 ## Playing
