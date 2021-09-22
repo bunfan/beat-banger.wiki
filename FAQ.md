@@ -47,7 +47,7 @@ Q : Where can I find the player created mods for the game?
 <br />
 
 Bug : My mods aren't showing up! ( 1.3 )
-> The path to the `chart.cfg` file should appear as such, `BeatBangerFolder > mods > yourmod `. If your mod is any deeper than one folder, it will not show up. Zips should be extracted and inside the mod should look similar to [this](https://github.com/bunfan/beat-banger-public/wiki).
+> The path to the `chart.cfg` file should appear as such, `BeatBangerFolder > mods > yourmod `. If your mod is any deeper than one folder, it will not show up. Zips should be extracted and the inside of the mod should look similar to [this](https://github.com/bunfan/beat-banger-public/wiki) (with the addition of voices and meta in 1.3).
 
 If this does not fix it, double check that your `meta` and `chart` configs have the correct label information, more info can be found [here](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3) and [here](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-2.0).
 
