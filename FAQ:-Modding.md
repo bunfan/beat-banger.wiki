@@ -1,7 +1,5 @@
 **This page is an ongoing project**
 
-<br />
-
 ## BBMT FAQ
 
 <br />
