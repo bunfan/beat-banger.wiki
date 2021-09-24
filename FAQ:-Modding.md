@@ -5,7 +5,7 @@
 <br />
 
 Q: Can I reopen a project after closing it with BBMT?
-> No, you cannot. However, you can import any mod into [Beat Wrangler](https://jtvjan.nl/tools/beatwrangler.html#start) to continue editing.
+> No, you cannot, _yet_. However, you can import any mod into [Beat Wrangler](https://jtvjan.nl/tools/beatwrangler.html#start) to continue editing.
 
 <br />
 
