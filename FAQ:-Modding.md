@@ -1,6 +1,22 @@
 **This page is an ongoing project**
 
-# BBMT Common Issues
+<br />
+
+## BBMT FAQ
+
+<br />
+
+Q: Can I reopen a project after closing it with BBMT?
+> No, you cannot. However, you can import and mod into [Beat Wrangler](https://jtvjan.nl/tools/beatwrangler.html#start) to continue editing.
+
+<br />
+
+Q: What is the bare minimum I need to use BBMT?
+> The only required assets needed to start charting with BBMT is one `anim` .png and one song .ogg
+
+<br />
+
+## BBMT Common Issues
 
 <br />
 
@@ -15,16 +31,5 @@ Issue: The beats don't line up/The notes don't hit where I want them to.
 * If the beats don't match with the song (but uniformly), its a problem with the offset. See [note formatting](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3).
 * If the beats are synced with the song at first but eventually desyncs, the BPM input into BBMT is incorrect or the songs BMP is variable. Variable BPM will be implemented into release 2.0.
 
-<br />
 
-# BBMT Common Questions
 
-<br />
-
-Q: Can I reopen a project after closing it with BBMT?
-> No, you cannot. However, you can import and mod into [Beat Wrangler](https://jtvjan.nl/tools/beatwrangler.html#start) to continue editing.
-
-<br />
-
-Q: What is the bare minimum I need to use BBMT?
-> The only required assets needed to start charting with BBMT is one `anim` .png and one song .ogg.
