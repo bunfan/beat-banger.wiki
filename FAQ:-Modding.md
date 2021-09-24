@@ -25,8 +25,8 @@ Issue : Play/Pause doesn't do anything/I can't chart notes/It loops once and sto
 
 Issue: The beats don't line up/The notes don't hit where I want them to.
 > There are a few potential problems and fixes:
-* If the animations "slap" is out of sync with the beat hit, it's a problem with the art. See [animation formatting](https://github.com/bunfan/beat-banger-public/wiki/Animation-Formatting).
-* If the beats don't match with the song (but uniformly), its a problem with the offset. See [note formatting](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3).
+* If the animations "slap" is out of sync with the beat hit, it's a problem with the art. See [animation formatting](https://github.com/bunfan/beat-banger-public/wiki/Animation-Formatting#the-animation).
+* If the beats don't match with the song (but uniformly), its a problem with the offset. See [note formatting](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3#parameters).
 * If the beats are synced with the song at first but eventually desyncs, the BPM input into BBMT is incorrect or the songs BMP is variable. Variable BPM will be implemented into release 2.0.
 
 
