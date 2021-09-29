@@ -5,7 +5,7 @@
 <br />
 
 Q: How do I install mods?
-> See [the general FAQ](https://github.com/bunfan/beat-banger-public/wiki/FAQ#common-bug-fixes).
+> If necessary unzip any files, and place the folder within the mods folder. Make sure the configs are only one folder deep. See the [general FAQ](https://github.com/bunfan/beat-banger-public/wiki/FAQ#common-bug-fixes) for more info.
 
 <br />
 
