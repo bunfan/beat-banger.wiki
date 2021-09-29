@@ -4,6 +4,11 @@
 
 <br />
 
+Q: How do I install mods?
+> See [the general FAQ](https://github.com/bunfan/beat-banger-public/wiki/FAQ#common-bug-fixes).
+
+<br />
+
 Q: Can I reopen a project after closing it with BBMT?
 > No, you cannot, _yet_. However, you can import any mod into [Beat Wrangler](https://jtvjan.nl/tools/beatwrangler.html#start) to continue editing.
 
