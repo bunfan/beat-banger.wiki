@@ -40,7 +40,7 @@ This can be achieve by letting the level run without pressing anything, or by sp
 
 To unlock this secret level, there are two steps.
 
-* Complete the [demo version](https://bunfan-games.itch.io/beat-banger) of Beat Banger
+* Complete the [demo version](https://bunfan-games.itch.io/beat-banger-demo of Beat Banger
 * Type `demogang` in the console on the main menu of the current version of that game.
 
 This easter egg works by looking for a file written in your appdata folder called `beat_banger_data.json`.
