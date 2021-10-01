@@ -19,7 +19,7 @@ Within the `anims` folder, another folder can be created called `fx`. This folde
 
 ![Dino sprite sheet with cum fx](https://i.imgur.com/YFgB3ED.png)
 
-On the left is the **Transition Effect**, coded as `effects`, which can be played for the first loop of a transition, and the first loop only. It matches the `anims` 6 fps as well as the resolution. On the right is the **Cum Effect**, or **Climax Effect**, which is unique as it can only be used in the `last_transition`. It follows the same resolution per frame but spans a much larger, 6x4 sprite sheet. Just like the **Transition Effect**, this also only plays through once, but the `anim` behind it can be set to loop until the end or remain static after one loop, found within `chart.cfg` > `looping`: `true` or `false`.
+On the left is the **Transition Effect**, coded as `effects`, which can be played for the first loop of a transition, and the first loop only. It matches the `anims` 6 fps as well as the resolution. On the right is the **Cum Effect**, or **Climax Effect**, which is unique as it can only be used in the `last_transition`. It follows the same resolution per frame but spans a much larger, 6x4 `3600 x 3200` sprite sheet. Just like the **Transition Effect**, this also only plays through once, but the `anim` behind it can be set to loop until the end or remain static after one loop, found within `chart.cfg` > `looping`: `true` or `false`.
 
 ## The Animation
 
