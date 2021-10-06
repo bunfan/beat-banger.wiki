@@ -54,7 +54,8 @@ If your mod is any deeper than one folder, it will not show up. Zips can not be 
 <br />
 
 Bug : There's no audio.
-> There is a feature to control audio in game, with the <kbp> - </kpb> <kbp> _ </kpb> and <kbp> = </kpb> <kbp> + </kpb> keys (these keys may vary depending the locale of your keyboard) . If that does not work, try a fresh install of BeatBanger. If the issue persists, the issue resides outside of BB, check your Windows audio mixer, output device, etc.
+There is a feature to control audio in game, with the <kbp> - </kpb> <kbp> _ </kpb> and <kbp> = </kpb> <kbp> + </kpb> keys (these keys may vary depending the locale of your keyboard). 
+> If that does not work, try a fresh install of BeatBanger. If the issue persists, the issue resides outside of BB, check your Windows audio mixer, output device, etc.
 
 <br />
 
