@@ -169,6 +169,6 @@ last_transition = {
 }
 last_beat = [320]
 post_song_delay = 5.0
-```
+
 
      This chart is subject to change / updates in later versions of beat banger. This page was written during version 1.3
