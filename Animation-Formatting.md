@@ -1,6 +1,6 @@
 ## Sprite Sheets
 
-Beat Banger stages are composed of, what the game refers to as, `anims`.  These `anims` are sprite sheets of simple 6 frame compositions. Beat Banger takes the 6 frames and displays them 1 by 1 (_starting in the top left and ending in the bottom right_) to create an animation. Here is an example of an `anim` separated for each frame.
+Beat Banger stages are composed of, what the game refers to as, `anims`.  These `anims` are sprite sheets of simple 6 frame compositions. Beat Banger takes the 6 frames and displays them 1 by 1 (_starting in the top left and ending in the bottom right_) to create an animation. We recommend these anims be `.png` files with tranparency, so that the background is seen, but `.jpg` is supported. Here is an example of an `anim` separated for each frame.
 
 ![1800x1600 example sprite](https://i.imgur.com/2ydID8u.png)
 
