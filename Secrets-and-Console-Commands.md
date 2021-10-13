@@ -40,6 +40,8 @@ This can be achieve by letting the level run without pressing anything, or by sp
 
 **This process is now obsolete, the stage can be downloaded from the mods menu**
 
+***
+
 To unlock this secret level, there are two steps.
 
 * Complete the [demo version](https://bunfan-games.itch.io/beat-banger-demo) of Beat Banger
