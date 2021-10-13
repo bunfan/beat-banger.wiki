@@ -33,5 +33,5 @@ Frame two through five can be used to convey time within an animation. Some `ani
 
 * 6 `png` images, 600x800 in a 3x2 grid. Transition_Fx are the same.
 * Cum_Fx is 24 images at the same res.
-* Transition and Cum Fx only play once. Transisiton disappears, Cum fx stays.
-* Frame 1 on a sheet is the `hit`, and Frame 6 is where a non-looped `anim` will stay
+* Transition and Cum Fx only play once. Transisiton disappears, Cum stays.
+* Frame 1 on a sheet is the note `hit`, and Frame 6 is where a non-looped `anim` will stay.
