@@ -1,6 +1,6 @@
 # Beat Banger wiki
 
-2.0 soon to come.                                           
+2.0 pages soon to come.                                           
 
 ## Pages
 
