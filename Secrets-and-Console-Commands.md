@@ -38,7 +38,7 @@ This can be achieve by letting the level run without pressing anything, or by sp
 
 ## Komdog Level
 
-### This process is now obsolete, the stage can be downloaded from the mods menu
+**This process is now obsolete, the stage can be downloaded from the mods menu**
 
 To unlock this secret level, there are two steps.
 
