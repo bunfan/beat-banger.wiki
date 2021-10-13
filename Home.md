@@ -1,8 +1,6 @@
 # Beat Banger wiki
 
-As we near 2.0, I will ready the wiki pages. 
-<br />
-                                                 <3 Grames
+2.0 soon to come.                                           
 
 ## Pages
 
