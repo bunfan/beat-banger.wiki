@@ -51,3 +51,18 @@ Q : What will the full version of BeatBanger include? (other than banging)
 > There is plans for an overworld with characters and locations, as well as story dialogue with gameplay effects. 
 
 <br />
+
+Q : What characters will be included in the full release?
+>  Because of legal issues, Kom is developing their own cast of BeatBanger team members to inhabit the game. You can read more about them on the [Twitter](https://twitter.com/BunFanGames)
+
+<br />
+
+Q : When/Where is BeatBanger 2.0 expected to release?
+> BeatBanger will release on Steam and Itch.io, hopefully within the coming months. 
+
+<br />
+
+Q : **Where is the Haru level???**
+> After reaching the Patreon goal, the patrons voted to include the bonus levels within the full release of the game.
+
+<br />
