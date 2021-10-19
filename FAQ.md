@@ -58,7 +58,7 @@ Q : What characters will be included in the full release?
 <br />
 
 Q : When/Where is BeatBanger 2.0 expected to release?
-> BeatBanger will release on Steam and Itch.io, hopefully within the coming months. 
+> BeatBanger will release on Steam. As of now, we don't have a clear timeframe for release, but the team (mostly Kom) is hard at work.
 
 <br />
 
