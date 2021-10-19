@@ -2,7 +2,7 @@
 
 <br />
 
-Q : Where is gallery mode and auto-play? <br />
+* Where is gallery mode and auto-play? <br />
 > [Gallery mode and Autoplay](https://github.com/bunfan/beat-banger-public/wiki/Controls,-Console-Commands,-and-Secrets) can be found here. 
 
 <br />
