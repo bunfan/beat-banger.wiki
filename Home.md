@@ -6,8 +6,6 @@
 
 ### **[BeatBanger FAQ](https://github.com/bunfan/beat-banger-public/wiki/FAQ)<br />**
 
-- **[Controls](https://github.com/bunfan/beat-banger-public/wiki/Controls)<br />**
-
 - **[ChangeLog](https://github.com/bunfan/beat-banger-public/wiki/ChangeLog)<br />**
 
 - **[How To Mod with BBMT](https://github.com/bunfan/beat-banger-modding-tool/wiki/Using-Beat-Banger-Modding-Tool-1.3-and-before.)<br />**
@@ -20,7 +18,7 @@
 
 - **[How To Mod: Animation Formatting](https://github.com/bunfan/beat-banger-public/wiki/Animation-Formatting)<br />**
 
-- **[Secrets and Console Commands](https://github.com/bunfan/beat-banger-public/wiki/Secrets-and-Console-Commands)<br />**
+- **[Controls, Console Commands, and Secrets](https://github.com/bunfan/beat-banger-public/wiki/Controls,-Console-Commands,-and-Secrets)<br />**
 
 ## Links
 
