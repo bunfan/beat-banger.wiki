@@ -12,7 +12,7 @@ New Features
 - Backwards compatibility with v0.031 charts
 - Firebase DB integration
 - Online chart downloading framework
-- Secret level ([Check the wiki](https://github.com/bunfan/beat-banger-public/wiki/Console-Commands)) :eyes:
+- Secret level ([Check the wiki](https://github.com/bunfan/beat-banger-public/wiki/Controls,-Console-Commands,-and-Secrets)) :eyes:
 
 # v1.1
 
