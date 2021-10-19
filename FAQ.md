@@ -1,4 +1,4 @@
-## Frequently Asked Questions
+# Frequently Asked Questions
 
 <br />
 
@@ -39,5 +39,15 @@ Q : Where can I find the demo version of the game?
 
 Q : Where can I find the player created mods for the game?
 > Within our [Discord Server](discord.gg/HHFAFUCv8e) is a channel for mod creation, discussion, and upload.
+
+<br />
+
+Q : Does BeatBanger/BunFan have merchandise?
+> Not currently, but we plan on it.
+
+<br />
+
+Q : What will the full version of BeatBanger include? (other than banging)
+> There is plans for an overworld with characters and locations, as well as story dialogue with gameplay effects. 
 
 <br />
