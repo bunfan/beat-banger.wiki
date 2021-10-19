@@ -1,6 +1,6 @@
 **This page is an ongoing project**
 
-## BBMT FAQ
+# BBMT FAQ
 
 <br />
 
