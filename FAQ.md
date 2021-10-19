@@ -53,7 +53,7 @@ Q : What will the full version of BeatBanger include? (other than banging)
 <br />
 
 Q : What characters will be included in the full release?
->  Because of legal issues, Kom is developing their own cast of BeatBanger team members to inhabit the game. You can read more about them on the [Twitter](https://twitter.com/BunFanGames)
+>  For legal reasons, Kom is developing their own cast of BeatBanger team members to inhabit the game. You can read more about them on the [Twitter](https://twitter.com/BunFanGames)
 
 <br />
 
