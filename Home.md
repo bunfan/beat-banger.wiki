@@ -1,6 +1,6 @@
 # Beat Banger wiki
 
-2.0 pages soon to come.                                           
+Welcome to the Beat Banger wiki! If you have any questions, please read the FAQ.                                          
 
 ## Pages
 
