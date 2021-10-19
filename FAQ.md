@@ -3,7 +3,7 @@
 <br />
 
 Q : Where is gallery mode and auto-play? <br />
-> [Gallery mode and Autoplay](https://github.com/bunfan/beat-banger-public/wiki/Controls,-Console-Commands,-and-Secrets)
+> [Gallery mode and Autoplay](https://github.com/bunfan/beat-banger-public/wiki/Controls,-Console-Commands,-and-Secrets) can be found here. 
 
 <br />
 
@@ -13,7 +13,7 @@ Q : What was the main inspiration behind the idea of Beat Banger?<br />
 <br />
 
 Q : What engine does the game run on?<br />
-> The [Godot](https://godotengine.org/) Engine
+> The [Godot](https://godotengine.org/) Engine (GDScript)
 
 <br />
 
@@ -23,7 +23,7 @@ Q : How do I make a mod for Beat Banger?<br />
 <br />
 
 Q : Are there any plans for a mobile version?<br />
-> There is a [Patreon](https://www.patreon.com/komdog/) goal of $4,200 USD per month. If reached, development of an Android port will begin.
+> There is a [Patreon](https://www.patreon.com/komdog/) goal of $4,200 USD per month. If reached, development of an Android port can begin.
 
 <br />
 
@@ -38,17 +38,17 @@ Q : Where can I find the demo version of the game?
 <br />
 
 Q : Where can I find the player created mods for the game?
-> Within our [Discord Server](discord.gg/HHFAFUCv8e) is a channel for mod creation, discussion, and upload.
+> Within our [Discord Server](discord.gg/HHFAFUCv8e) is a channel for mod creation, discussion, and upload. Stop by and say hi!
 
 <br />
 
 Q : Does BeatBanger/BunFan have merchandise?
-> Not currently, but we plan on it.
+> Not currently, but we absolutely plan on it.
 
 <br />
 
 Q : What will the full version of BeatBanger include? (other than banging)
-> There is plans for an overworld with characters and locations, as well as story dialogue with gameplay effects. 
+> There is plans for an overworld with characters and locations, as well as story dialogue that affects gameplay. 
 
 <br />
 
