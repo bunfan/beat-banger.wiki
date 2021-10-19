@@ -34,7 +34,7 @@ Issue: The beats don't line up/The notes don't hit where I want them to.
 * If the beats don't match with the song (but uniformly), its a problem with the offset. See [note formatting](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3#parameters).
 * If the beats are synced with the song at first but eventually desyncs, the BPM input into BBMT is incorrect or the songs BPM is variable. Variable BPM will be implemented into release 2.0.
 
-# Common Mod Bugs
+# Common Mod Issues
 
 <br />
 
