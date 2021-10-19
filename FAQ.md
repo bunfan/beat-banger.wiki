@@ -63,6 +63,6 @@ Q : When/Where is BeatBanger 2.0 expected to release?
 <br />
 
 Q : **Where is the Haru level???**
-> After reaching the Patreon goal, the patrons voted to include the bonus levels within the full release of the game.
+> After reaching the Patreon goal, the patrons voted to include the bonus levels within the full release of the game. How they will be implemented is up to Komdog.
 
 <br />
