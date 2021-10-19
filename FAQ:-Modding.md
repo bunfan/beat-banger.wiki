@@ -56,5 +56,5 @@ Bug : The mod screen scrolls too fast. :(
 
 <br />
 
-Bug : I can't get the console open or find it.
-> Check [the command list](https://github.com/bunfan/beat-banger-public/wiki/Secrets-and-Console-Commands) for more info.
+Bug : I'm having an issue with my mod!
+> With any specifics, it will be hard to help. After playing the troublesome mod, type `viewlog` in the console. This will bring up the games log text file. Look for the line where you loaded the level and check what errors occurred. 
