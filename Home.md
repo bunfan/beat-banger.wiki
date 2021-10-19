@@ -4,7 +4,7 @@
 
 ## Pages
 
-- **[FAQ and Bugfixes](https://github.com/bunfan/beat-banger-public/wiki/FAQ)<br />**
+- **[BeatBanger FAQ](https://github.com/bunfan/beat-banger-public/wiki/FAQ)<br />**
 
 - **[Controls](https://github.com/bunfan/beat-banger-public/wiki/Controls)<br />**
 
