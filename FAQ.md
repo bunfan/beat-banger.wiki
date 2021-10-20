@@ -53,7 +53,7 @@
 <br />
 
 * What characters will be included in the full release?
->  For legal reasons, Kom is developing their own cast of BeatBanger team members to inhabit the game. You can read more about them on the [Twitter](https://twitter.com/BunFanGames)
+>  For legal reasons, Kom is developing their own cast of BeatBanger team members to inhabit the game. You can read more about them on the [Twitter](https://twitter.com/BunFanGames).
 
 <br />
 
