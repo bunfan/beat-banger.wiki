@@ -39,6 +39,8 @@
 
 ***
 
+<br />
+
 * Does BeatBanger/BunFan have merchandise?
 > Not currently, but we absolutely plan on it.
 
@@ -65,3 +67,6 @@
 <br />
 
 ***
+
+<br />
+
