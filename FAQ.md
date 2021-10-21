@@ -27,7 +27,7 @@
 
 <br />
 
-* Any chances for port on consoles?<br />
+* Are there any plans for a console version?<br />
 > There is no plan for a console release.
 
 <br />
