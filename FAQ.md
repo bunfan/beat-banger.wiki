@@ -59,6 +59,6 @@
 <br />
 
 * **Where is the Haru level???**
-> After reaching the Patreon goal, the patrons voted to include the bonus levels within the full release of the game. How they will be implemented is up to Komdog.
+> After reaching the Patreon goal, the patrons voted to include the bonus levels within the full release of the game. How they will be implemented is still being determined.
 
 <br />
