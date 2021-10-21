@@ -32,10 +32,6 @@
 
 <br />
 
-* Where can I find the demo version of the game?
-> Here : https://bunfan-games.itch.io/beat-banger-demo The password is demogang
-
-<br />
 
 * Where can I find the player created mods for the game?
 > Within our [Discord Server](discord.gg/HHFAFUCv8e) is a channel for mod creation, discussion, and upload. Stop by and say hi!
