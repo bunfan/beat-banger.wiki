@@ -8,12 +8,12 @@
 <br />
 
 * What was the main inspiration behind the idea of Beat Banger?<br />
-> I thought the idea was fun
+> I thought the idea was fun.
 
 <br />
 
 * What engine does the game run on?<br />
-> The [Godot](https://godotengine.org/) Engine (GDScript)
+> The [Godot](https://godotengine.org/) Engine (GDScript).
 
 <br />
 
