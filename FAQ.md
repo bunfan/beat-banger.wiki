@@ -32,11 +32,14 @@
 
 <br />
 
-
 * Where can I find the player created mods for the game?
 > Within our [Discord Server](discord.gg/HHFAFUCv8e) is a channel for mod creation, discussion, and upload. Stop by and say hi!
 
 <br />
+
+
+***
+
 
 * Does BeatBanger/BunFan have merchandise?
 > Not currently, but we absolutely plan on it.
@@ -62,3 +65,5 @@
 > After reaching the Patreon goal, the patrons voted to include the bonus levels within the full release of the game. How they will be implemented is still being determined.
 
 <br />
+
+***
