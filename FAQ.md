@@ -47,7 +47,7 @@
 <br />
 
 * What will the full version of BeatBanger include? (other than banging)
-> There is plans for an overworld with characters and locations, as well as story dialogue that affects gameplay. 
+> There are plans for an overworld with characters and locations, as well as story dialogue that affects gameplay. 
 
 <br />
 
@@ -86,7 +86,7 @@
 <br />
 
 * What platform features will we see with the full release?
-> We are in works to have Steam workshop support and achievements. 
+> We are in the works to have Steam workshop support and achievements. 
 
 <br />
 
