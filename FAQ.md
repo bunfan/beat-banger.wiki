@@ -71,12 +71,12 @@
 <br />
 
 * Will the full release have more commands and secrets?
-> Yes! The full game will have many fun secrets and cheat codes.
+> Yes! The full game will have many fun secrets, easter eggs, and cheat codes.
 
 <br />
 
 * Are there any plans for future projects?
-> There are currently other projects but as of right now, all efforts are being put towards Beat Banger.
+> There are currently other projects but as of right now, all efforts are being put towards Beat Banger and its full development/release.
 
 <br />
 
@@ -86,12 +86,12 @@
 <br />
 
 * What platform features will we see with the full release?
-> We are in the works to have Steam workshop support and achievements. 
+> We plan to have Steam achievements as well as full Workshop support.
 
 <br />
 
 * Are there any plans for more community events in the future? 
-> Absolutely. We will be hosting game events, giveaways and community hosted events! Make sure to join the [Discord](https://discord.com/invite/HHFAFUCv8e)!
+> Absolutely. We will be hosting game nights, giveaways, and community hosted events! Make sure to join the [Discord](https://discord.com/invite/HHFAFUCv8e)!
 
 <br />
 
@@ -106,12 +106,12 @@
 <br />
 
 * Will BunFan have a physical office?
-> Yes :)
+> We shall see :)
 
 <br />
 
 * What genres of music can we expect in the game?
-> The music will primarily be focused around the House genre.
+> The music will primarily be focused around the House/Electronic Dance genre.
 
 <br />
 
