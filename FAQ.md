@@ -96,7 +96,7 @@
 <br />
 
 * Will Beat Banger support videos?
-> The engine currently supports ogg4 and webm for video files, so we are hoping to implement those.
+> The engine currently supports ogg and webm for video files, so we are hoping to implement those.
 
 <br />
 
