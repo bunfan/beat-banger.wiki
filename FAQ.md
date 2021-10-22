@@ -70,3 +70,57 @@
 
 <br />
 
+* Will the full release have more commands and secrets?
+> Yes! The full game will have many fun secrets and cheat codes.
+
+<br />
+
+* Are there any plans for future projects?
+> There are currently other projects but as of right now, all efforts are being put towards Beat Banger.
+
+<br />
+
+* What features will be implemented into the main game?
+> https://github.com/bunfan/beat-banger-public/projects/4
+
+<br />
+
+* What platform features will we see with the full release?
+> We are in works to have Steam workshop support and achievements. 
+
+<br />
+
+* Are there any plans for more community events in the future? 
+> Absolutely. We will be hosting game events, giveaways and community hosted events! Make sure to join the [Discord](https://discord.com/invite/HHFAFUCv8e)!
+
+<br />
+
+* Will Beat Banger support videos?
+> The engine currently supports ogg4 and webm for video files, so we are hoping to implement those.
+
+<br />
+
+* When is Beat Banger 2.0 expected to release?
+> The team is shooting for Q4 of 2022. Wish us luck!
+
+<br />
+
+* Will BunFan have a physical office?
+> Yes :)
+
+<br />
+
+* What genres of music can we expect in the game?
+> The music will primarily be focused around the House genre.
+
+<br />
+
+* Will there be any `modern reference` characters or places in the game?
+> No, we must avoid any and all copyrighted content within the game.
+
+<br />
+
+* Will Beat Banger have difficulties for charts and gameplay?
+> Most likely yes! We would like to have these make a return to BB.
+
+
