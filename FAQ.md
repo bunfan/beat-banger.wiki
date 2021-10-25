@@ -2,6 +2,12 @@
 
 <br />
 
+* What is BeatBanger?
+> Beat Banger is a simple NSFW rhythm game created using the Godot Engine.
+This is BunFan Games' first ever released project.
+
+<br />
+
 * Where is gallery mode and auto-play? <br />
 > [Gallery mode and Autoplay](https://github.com/bunfan/beat-banger-public/wiki/Controls,-Console-Commands,-and-Secrets) can be found here. 
 
