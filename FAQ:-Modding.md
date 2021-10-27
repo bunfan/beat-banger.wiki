@@ -38,6 +38,11 @@ Issue: The beats don't line up/The notes don't hit where I want them to.
 
 <br />
 
+Bug: My mod ends too early/on the wrong transition.
+> Make sure you check the `chart.cfg` for the updated `last_beat` transistion. In 1.2x, it was coded as `lastBeat`, but for 1.3 it's `last_beat`. See (formatting)[https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3] for more info.
+
+<br />
+
 Bug : My mods aren't showing up! ( 1.3 )
 > The path to the `chart.cfg` file should appear as such, ![File browser of bb](https://i.imgur.com/SNhEJdh.png) 
 
