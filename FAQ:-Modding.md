@@ -65,3 +65,9 @@ Bug : The mod screen scrolls too fast. :(
 
 Bug : I'm having an issue with my mod!
 > With any specifics, it will be hard to help. After playing the troublesome mod, type `viewlog` in the console. This will bring up the games log text file. Look for the line where you loaded the level and check what errors occurred. 
+
+<br />
+
+Bug : The cum scene is broken in gallery!
+<br />
+> This comes as another bug from appearing with mods coming from 1.2 to 1.3. To have a working ending cum scene, you need to code the last transition as `last_transition` rather than a normal transition beat number. More can be found [here](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3#transition-structure).
