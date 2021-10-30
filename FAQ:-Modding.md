@@ -70,4 +70,4 @@ Bug : I'm having an issue with my mod!
 
 Bug : The cum scene is broken in gallery!
 <br />
-> This comes as another bug from appearing with mods coming from 1.2 to 1.3. To have a working ending cum scene, you need to code the last transition as `last_transition` rather than a normal transition beat number. More can be found [here](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3#transition-structure).
+> This is another bug with mods coming from 1.2 to 1.3. To have a working ending cum scene, you need to code the last transition as `last_transition` rather than a normal transition with a beat number. Both of these work in game, but the gallery needs `last_transition` to correctly display it. More can be found [here](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3#transition-structure).
