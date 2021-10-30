@@ -129,4 +129,76 @@ This is BunFan Games' first ever released project.
 * Will Beat Banger have difficulties for charts and gameplay?
 > Most likely yes! We would like to have these make a return to BB.
 
+***
 
+<br />
+
+* Will the game feature varying clothes and hairstyles for characters?
+> We weren't planning on it but thats a really good idea and we could totally try to add that.
+
+<br />
+
+* How many levels are planned? 
+> Each character is going to have a handful of stages and levels each, the exact number is still up in the air.
+
+<br />
+
+* Will the story change based on things we choose to do?
+> Yes, we plan to have both dialogue and interactions in the overworld effect.
+
+<br />
+
+* What will the overworld look like?
+> The overworld will be primarily pixel graphics, will small sprites for characters. We plan and sourcing an artist for help with this.
+
+<br />
+
+* What will the cutscenes look like?
+> The cutscenes are currently planned to be in a visual novel-esque style, with still frames with some motion and text boxes.
+
+<br />
+
+* Will there be mini-games within Beat Banger
+> Potentially yes, if we have time we could look into adding small side tasks. 
+
+<br />
+
+* Will an antagonist group be present within the game?
+> We never actually thought of that, but we like that idea.
+
+<br />
+
+* Will the game have voice acting?
+> Yes, and we will likely hold casting calls for the roles as well.
+
+<br />
+
+* Will there be DLC?
+> We would like to have free content updates after the full release of the game. 
+
+<br />
+
+* What game modes will be featured? 
+> As of now we are only planning on releasing a freeplay mode alongside side campaign. 
+
+<br />
+
+* Will there be a character creator? Can we change cocks?
+> Yeah, we plan on it, though it will not create any drastic changes, and the overworld model is a small sprite with not alot of customization. We are looking into have customizable sprites for cocks as well as clothing and hair changes for NPCs.
+
+<br />
+
+* With there be any receiving POV stages?
+> Maybe will Gale, yeah!
+
+<br />
+
+* Will there be any special game modes or stage modifiers?
+> We can look into adding those into freeplay later along in development. 
+
+<br />
+
+* Will the game be in multiple languages?
+> Absolutely!! And we are going to look for lots of help when we begin localizations.
+
+<br />
