@@ -8,7 +8,7 @@ Welcome to the Beat Banger wiki! If you have any questions, please read the FAQ.
 
 - **[ChangeLog](https://github.com/bunfan/beat-banger-public/wiki/ChangeLog)<br />**
 
-- **[How To Mod with BBMT](https://github.com/bunfan/beat-banger-modding-tool/wiki/Using-Beat-Banger-Modding-Tool-1.3-and-before.)<br />**
+- **[How To Mod with BBMT](https://github.com/bunfan/beat-banger-modding-tool/wiki/Using-Beat-Banger-Modding-Tool-v1.22)<br />**
 
 - **[How To Mod: FAQ, Bugs, and Common Issues](https://github.com/bunfan/beat-banger-public/wiki/FAQ:-Modding)<br />**
 
