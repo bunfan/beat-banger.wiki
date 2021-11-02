@@ -49,6 +49,8 @@ Bug : My mods aren't showing up! ( 1.3 )
 If your mod is any deeper than one folder, it will not show up. Zips can not be opened by the engine, extract them. If this does not fix it, double check that your `meta` and `chart` configs have the correct label information and do not match other installed mods, see below.
 <br />
 
+<br />
+
 Issue: My mods have all the same name.
 > Edit the `meta` configs. If they don't have one, give them one.
 
