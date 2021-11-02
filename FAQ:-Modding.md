@@ -52,7 +52,7 @@ If your mod is any deeper than one folder, it will not show up. Zips can not be 
 <br />
 
 Issue: My mods have all the same name.
-> Edit the `meta` configs. If they don't have one, give them one. See above.
+> Edit the `meta` configs. If they don't have one, give them one. See above and below.
 
 <br />
 
