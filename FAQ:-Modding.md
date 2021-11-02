@@ -58,7 +58,7 @@ Issue: My mods have all the same name.
 
 <br />
 
-`
+```
 [META]
 
 mod_title=" "
@@ -67,7 +67,7 @@ mod_artist=" "
 song_artist=" "
 song_title=" "
 length=" "
-`
+```
 
 <br />
 
