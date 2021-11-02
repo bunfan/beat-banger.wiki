@@ -46,7 +46,23 @@ Bug: My mod ends too early/on the wrong transition.
 Bug : My mods aren't showing up! ( 1.3 )
 > The path to the `chart.cfg` file should appear as such, ![File browser of bb](https://i.imgur.com/SNhEJdh.png) 
 
-If your mod is any deeper than one folder, it will not show up. Zips can not be opened by the engine, extract them. If this does not fix it, double check that your `meta` and `chart` configs have the correct label information and do not match other installed mods, more info can be found [here](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3) and [here](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-2.0).
+If your mod is any deeper than one folder, it will not show up. Zips can not be opened by the engine, extract them. If this does not fix it, double check that your `meta` and `chart` configs have the correct label information and do not match other installed mods, see below.
+<br />
+
+Issue: My mods have all the same name.
+> Edit the `meta` configs. If they don't have one, give them one.
+
+`meta.cfg`
+
+`[META]
+
+mod_title=" "
+mod_creator=" "
+mod_artist=" "
+song_artist=" "
+song_title=" "
+length=" "
+`
 
 <br />
 
