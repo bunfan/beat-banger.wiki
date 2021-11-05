@@ -202,3 +202,57 @@ This is BunFan Games' first ever released project.
 > Absolutely!! And we are going to look for lots of help when we begin localizations.
 
 <br />
+
+***
+
+<br />
+
+* Can we expect joke/meme content in the game. 
+> Most definitely.
+
+<br />
+
+* For someone who wants to start coding, what's a good tool/place to start?\
+> Godot. It has great documentation and is very visual and good for beginners. 
+ 
+<br />
+
+* Kom’s favorite mods?
+> Judy’s Horse mods and Rhythm Heaven charts
+
+<br />
+
+* Can we expect special animations or endings for perfecting a level.
+> Totally! We are looking to implement a kind of “star power” meter to give you bonus points and special anims. 
+
+<br />
+
+* Can we expect charting contests?
+> Thats a fun idea, we can look into that. 
+
+<br />
+
+* Is there a possibility of having more than one character in a stage?
+> Very much a possibility :) 
+
+<br />
+
+* Will there be a site for browsing mods?
+> We plan on maily using the Steam workshop but we are looking into implementing the API into a site.
+
+<br />
+
+* What will the price of Beat Banger be?
+> It’s up in the air right now, but we are look at anywhere from Free - 10ish US dollars.
+
+<br />
+
+* Will the full game have rumble features?
+> That's a sick idea, maybe!
+
+<br />
+
+* Will BB ever be in VR?
+> It's entirely possible but it would be a crazy amount of work. Not something we are looking into currently. 
+
+<br />
