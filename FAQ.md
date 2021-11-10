@@ -63,7 +63,7 @@ This is BunFan Games' first ever released project.
 <br />
 
 * When/Where is BeatBanger 2.0 expected to release?
-> BeatBanger will release on Steam. As of now, we don't have a clear timeframe for release, but the team _(mostly Kom)_ is hard at work.
+> BeatBanger will release on Steam. As of now, we don't have a clear timeframe for release, but the team _(mostly Kom)_ is hard at work and we are shooting for Q4 2022.
 
 <br />
 
