@@ -1,8 +1,6 @@
 _All audio within Beat Banger is required to be the file type `.ogg`. No other audio types can be read._
 ## Music
 
-<br />
-
 The music for a Beat Banger stage is found within the `songs` folder. Just as stated above, it must be an `.ogg`. The song should be trimmed correctly, leaving minimal empty spaces near the beginning and end and should not peak anywhere near 0dB. The higher quality you can get, the better. 
 
 Volume is controlled by `music_volume` in the `chart.cfg` and the path is specified within `songpath`.
