@@ -1,3 +1,5 @@
+### **Ctrl + F to find questions. **
+
 ## Frequently Asked Questions
 
 <br />
