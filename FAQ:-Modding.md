@@ -1,11 +1,11 @@
 **This page is an ongoing project**
 
-# BBMT FAQ
+# Beat Banger Modding FAQ
 
 <br />
 
 Q: How do I install mods?
-> If necessary unzip any files, and place the folder within the mods folder. Make sure the configs are only one folder deep. See [below](https://github.com/bunfan/beat-banger-public/wiki/FAQ:-Modding#common-mod-issues) for more info.
+> If necessary, unzip any files, and place the folder within the mods folder. Make sure the configs are only one folder deep. See [below](https://github.com/bunfan/beat-banger-public/wiki/FAQ:-Modding#common-mod-issues) for more info.
 
 <br />
 
