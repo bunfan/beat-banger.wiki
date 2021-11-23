@@ -16,6 +16,8 @@ Welcome to the Beat Banger wiki! If you have any questions, please read the rele
 
 - **[How To Mod: Animation Formatting](https://github.com/bunfan/beat-banger-public/wiki/Animation-Formatting)<br />**
 
+- **[How To Mod: Audio Formatting](https://github.com/bunfan/beat-banger/wiki/Audio-Formatting)<br />**
+
 - **[Controls, Console Commands, and Secrets](https://github.com/bunfan/beat-banger-public/wiki/Controls,-Console-Commands,-and-Secrets)<br />**
 
 ## Links
