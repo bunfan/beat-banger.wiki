@@ -25,7 +25,7 @@ Transition FX are specified within `transition_sound` within each transition.
 
 ## Climax FX
 
-Climax FX are identical to Transition FX but only occur on the `last_transiton` transition. They are encouraged to be longer since they can play as long as the stage and `post_song_delay` continues. Climax FX do not replace Transition FX but instead play along-side them.
+Climax FX are identical to Transition FX but only occur on the `last_transiton` transition. They are encouraged to be longer since they can play as long as the `post_song_delay` continues. Climax FX do not replace Transition FX but instead play along-side them.
 
 Climax FX are specified within `climax_sound` within `last_transition`.
 
