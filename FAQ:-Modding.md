@@ -1,5 +1,3 @@
-**This page is an ongoing project**
-
 ## Beat Banger Modding FAQ
 
 <br />
