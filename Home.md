@@ -10,7 +10,7 @@ Welcome to the Beat Banger wiki! If you have any questions, please read the rele
 
 - **[How To Mod with BBMT](https://github.com/bunfan/beat-banger-modding-tool/wiki/Using-Beat-Banger-Modding-Tool-v1.22)<br />**
 
-- **[How To Mod: FAQ, Bugs, and Common Issues](https://github.com/bunfan/beat-banger-public/wiki/FAQ:-Modding)<br />**
+- **[FAQ: Modding](https://github.com/bunfan/beat-banger-public/wiki/FAQ:-Modding)<br />**
 
 - **[How To Mod: Chart Formatting 1.3](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3)<br />**
 
