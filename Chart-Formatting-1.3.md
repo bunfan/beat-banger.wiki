@@ -1,4 +1,4 @@
-This is the format for the Beat Banger chart in version 1.3.
+_This is the format for the Beat Banger charts in version 1.3_
 
 ## Parameters
 Initialization Parameters
