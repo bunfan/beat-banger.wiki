@@ -9,7 +9,12 @@ Q: How do I install mods?
 
 <br />
 
-Q: Can I reopen a project after closing it with BBMT?
+Q: What's wrong with a mod/why is it not working?
+> Without any specifics, it will be hard to help. After playing the troublesome mod, go to the main menu, and type `viewlog` in the console. This will bring up the games log text file. Look for the line where you loaded the level and check what errors occurred. It will tell you at what line the errors occurred and what the game expects to find. 
+
+<br />
+
+Q: Can I reopen a BBMT project?
 > No, you cannot, _yet_. However, you can import any mod into [Beat Wrangler](https://jtvjan.nl/tools/beatwrangler.html#start) to continue editing.
 
 <br />
@@ -86,10 +91,6 @@ Bug : The mod screen scrolls too fast. :(
 
 <br />
 
-Bug : I'm having an issue with my mod!
-> With any specifics, it will be hard to help. After playing the troublesome mod, type `viewlog` in the console. This will bring up the games log text file. Look for the line where you loaded the level and check what errors occurred. 
-
-<br />
 
 Bug : The cum scene is broken in gallery!
 <br />
