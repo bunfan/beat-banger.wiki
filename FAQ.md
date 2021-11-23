@@ -1,5 +1,3 @@
-<br />
-
 **Ctrl + F to find questions.**
 
 <br />
