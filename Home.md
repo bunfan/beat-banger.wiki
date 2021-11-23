@@ -14,8 +14,6 @@ Welcome to the Beat Banger wiki! If you have any questions, please read the FAQ.
 
 - **[How To Mod: Chart Formatting 1.3](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3)<br />**
 
-- **[How To Mod: Chart Formatting 2.0](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-2.0)<br />**
-
 - **[How To Mod: Animation Formatting](https://github.com/bunfan/beat-banger-public/wiki/Animation-Formatting)<br />**
 
 - **[Controls, Console Commands, and Secrets](https://github.com/bunfan/beat-banger-public/wiki/Controls,-Console-Commands,-and-Secrets)<br />**
