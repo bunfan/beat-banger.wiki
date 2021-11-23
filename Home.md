@@ -1,6 +1,6 @@
 # Beat Banger wiki
 
-Welcome to the Beat Banger wiki! If you have any questions, please read the FAQ.                                          
+Welcome to the Beat Banger wiki! If you have any questions, please read the relevant FAQ.                                          
 
 ## Pages
 
