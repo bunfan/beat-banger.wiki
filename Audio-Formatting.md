@@ -33,7 +33,7 @@ Climax FX are specified within `climax_sound` within `last_transition`.
 
 ## Voicebank 
 
-The voice bank is found within the `voice` folder. Inside this folder, should be another array of folders, each with a unique name. These folder names will be what is called within the `chart.cfg` `voice_bank` > `name` line. Voices occur based on their assigned `interval`. For example a voice bank with an `interval` of 8, will attempt to play a voice on note events (not beats) that are divisible by 8. 
+The voice bank is found within the `voice` folder. Inside this folder, should be another array of folders, each with a unique name. These folder names will be what is called within the `chart.cfg` `voice_bank` > `name` line. Voices occur based on their assigned `interval`. For example a voice bank with an `interval` of 8, will attempt to play voices on note event beat numbers that are divisible by 8. 
 
 Voice banks are found within `voicebank`, with `name` and `interval` below it, within each transition.
 
