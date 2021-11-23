@@ -1,4 +1,4 @@
-_All audio within Beat Banger is required to be the file type `.ogg`. No other audio types can be read. _
+_All audio within Beat Banger is required to be the file type `.ogg`. No other audio types can be read._
 ## Music
 
 <br />
