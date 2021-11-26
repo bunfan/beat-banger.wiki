@@ -2,7 +2,7 @@
 
 Beat Banger stages are composed of, what the game refers to as, `anims`.  These `anims` are sprite sheets of simple 6 frame compositions. Beat Banger takes the 6 frames and displays them 1 by 1 (_starting in the top left and ending in the bottom right_) to create an animation. We recommend these anims be `.png` files with tranparency, so that the background is seen, but `.jpg` is supported. Here is an example of an `anim` separated for each frame.
 
-![1800x1600 example sprite](https://i.imgur.com/2ydID8u.png)
+![1800x1600 example sprite](https://i.imgur.com/7UT4xi6.png)
 
 **This ratio is the most important thing here, whereas the resolution has a small amount of leeway.**
 
@@ -17,7 +17,7 @@ It is recommended you create your artwork for the `anims` in your program of cho
 
 Within the `anims` folder, another folder can be created called `fx`. This folder is optional but can add lots of pizazz to your stage. Here is an example of two different `fx` that can be used within 1.3. The Art below the effects is purely for demonstration purposes, and the actual `fx` sheets should only have the desired effects shown. 
 
-![Dino sprite sheet with cum fx](https://i.imgur.com/YFgB3ED.png)
+![Dino sprite sheet with cum fx](https://i.imgur.com/pP0ptba.png)
 
 On the left is the **Transition Effect**, coded as `effects`, which can be played for the first loop of a transition, and the first loop only. It matches the `anims` 6 fps as well as the resolution. On the right is the **Cum Effect**, or **Climax Effect**, which is unique as it can only be used in the `last_transition`. It follows the same resolution per frame but spans a much larger, 6x4 `3600 x 3200` sprite sheet. Just like the **Transition Effect**, this also only plays through once, but the `anim` behind it can be set to loop until the end or remain static after one loop, found within `chart.cfg` > `looping`: `true` or `false`.
 
@@ -25,7 +25,7 @@ On the left is the **Transition Effect**, coded as `effects`, which can be playe
 
 When a note is input into beat banger, a sprite sheet is played, beginning with the first frame. This first frame should convey the “beat” within your animation, in other words, a full complete motion. Within frames two to five, the goal is to return to a neutral position and emphasize the motion you desire. Frame six will be the last frame seen before a new beat/loop and as such, should loop well into frame 1. Here is an example.
 
-![Bunny and Dog examples](https://i.imgur.com/Y7OD4R5.png)
+![Bunny and Dog examples](https://i.imgur.com/9yugKPh.png)
 
 Frame two through five can be used to convey time within an animation. Some `anims` return very quickly to a neutral position and share similar frames, _see example on the right_. Others have each frame be unique to give a longer perceived animation, _see example on the left_. If you want to change the speed of which BeatBanger plays your animation, see `loop_speed` in [Chart Formatting](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3)
 
