@@ -47,7 +47,7 @@ Bug: My mod ends too early/on the wrong transition.
 <br />
 
 Bug : My mods aren't showing up! ( 1.3 )
-> The path to the `chart.cfg` file should appear as such, ![File browser of bb](blob:https://imgur.com/fcb819e9-5080-457c-b121-53dbb9721cbf) 
+> The path to the `chart.cfg` file should appear as such, ![File browser of bb](https://i.imgur.com/eCxssE0.png) 
 
 If your mod is any deeper than one folder, it will not show up. Zips can not be opened by the engine, extract them. If this does not fix it, double check that your `meta` and `chart` configs have the correct label information and do not match other installed mods, see below.
 <br />
