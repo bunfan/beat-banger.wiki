@@ -9,7 +9,7 @@ Volume is controlled by `music_volume` in the `chart.cfg` and the path is specif
 
 ## Sound FX
 
-The sound effects within a stage are found within the `sfx` folder. A stage’s sound FX occur at the beginning (first frame) of every `anim` loop. And persist from there, hence why it is important that they end soon after, as to not have overlapping sounds. The sounds chose should, like the music, have minimal empty space and be as high quality as possible. It is important that the sound desired “hit” occurs near the very beginning of the sound effect file to appropriately match the “hit” event in game. 
+The sound effects within a stage are found within the `sfx` folder. A stage’s sound FX occur at the beginning (first frame) of every `anim` loop. And persist from there, hence why it is important that they end soon after, as the engine will not play the next sound over the previous sound. The sounds chose should, like the music, have minimal empty space and be as high quality as possible. It is important that the sound desired “hit” occurs near the very beginning of the sound effect file to appropriately match the “hit” event in game. 
 
 Sound FX is controlled by `sfx_volume` in the chart.cfg and the path is specified within `sound_fx` within each Transition.
 
