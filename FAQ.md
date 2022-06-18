@@ -83,12 +83,12 @@ This is BunFan Games' first ever released project.
 <br />
 
 * Are there any plans for more community events in the future? 
-> Absolutely. We will be hosting game nights, giveaways, and community hosted events! Make sure to join the [Discord](https://discord.com/invite/HHFAFUCv8e)!
+> Absolutely. We will be hosting game nights, giveaways, and community hosted events! Make sure to join the [Discord](https://discord.com/invite/bunfan)!
 
 <br />
 
 * Will Beat Banger support videos?
-> The engine currently supports ogg and webm for video files, we are looking into adding webm support. 
+> The engine currently supports ogg and webm for video files, we are looking into adding webm support for cutscenes.
 
 <br />
 
@@ -103,12 +103,12 @@ This is BunFan Games' first ever released project.
 <br />
 
 * How many levels are planned? 
-> Each character is going to have a handful of stages and levels each, the exact number is still up in the air.
+> Each character is going to have a few stages and levels each, the exact number is still up in the air.
 
 <br />
 
 * What will the cutscenes look like?
-> The cutscenes are currently planned to be in a visual novel-esque style, with portraits of the main cast and co.
+> The cutscenes are currently planned to be in a visual novel-esque style, with drawn scenes and interactions.
 
 <br />
 
@@ -142,14 +142,8 @@ This is BunFan Games' first ever released project.
 
 <br />
 
-* Can we expect special animations or endings for perfecting a level.
-> Totally, we plan on having different occurrences depending on your ranks.
-
-<br />
-
 * Will there be a site for browsing mods?
-> We plan on maily using the Steam workshop but we are looking into implementing the API into a site.
-
+> We plan on maily using the Steam workshop.
 <br />
 
 * What will the price of Beat Banger be?
