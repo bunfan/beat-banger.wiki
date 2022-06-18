@@ -1,3 +1,22 @@
-# [**Beat Banger 2.0: Steam Release Wiki**](https://github.com/bunfan/beat-banger/wiki/Beat-Banger-2.0-Wiki)
+# Beat Banger wiki
 
-# [**Beat Banger 1.3: Early Access Wiki**](https://github.com/bunfan/beat-banger/wiki/Beat-Banger-1.3-Wiki)
+Welcome to the Beat Banger wiki! If you have any questions, please read the relevant FAQ.                                          
+
+## Pages
+
+### **[BeatBanger FAQ](https://github.com/bunfan/beat-banger-public/wiki/FAQ)<br />**
+
+- **[ChangeLog](https://github.com/bunfan/beat-banger-public/wiki/ChangeLog)<br />**
+
+- **[FAQ: Modding](https://github.com/bunfan/beat-banger-public/wiki/FAQ:-Modding)<br />**
+
+- **[How To Mod with BBMT](https://github.com/bunfan/beat-banger-modding-tool/wiki/Using-Beat-Banger-Modding-Tool-v1.22)<br />**
+
+- **[How To Mod: Chart Formatting 1.3](https://github.com/bunfan/beat-banger-public/wiki/Chart-Formatting-1.3)<br />**
+
+- **[How To Mod: Animation Formatting](https://github.com/bunfan/beat-banger-public/wiki/Animation-Formatting)<br />**
+
+- **[How To Mod: Audio Formatting](https://github.com/bunfan/beat-banger/wiki/Audio-Formatting)<br />**
+
+- **[Controls, Console Commands, and Secrets](https://github.com/bunfan/beat-banger-public/wiki/Controls,-Console-Commands,-and-Secrets)<br />**
+
